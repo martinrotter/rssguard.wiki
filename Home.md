@@ -2,8 +2,6 @@ RSS Guard
 =========
 
 Welcome to RSS Guard wiki! Please, make yourself comfortable here.
-
-**[Versioning](#markdown-header-versioning) | [Issue reporting](#markdown-header-issue-reporting) | [Compilation](#markdown-header-compilation) | [Portable setup](#markdown-header-portable-setup) | [Localizations](#markdown-header-localizations) | [Tutorial](Tutorial)**
 - - -
 Versioning
 ---------------

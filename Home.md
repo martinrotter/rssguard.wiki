@@ -40,7 +40,7 @@ To redirect debug output of RSS Guard to log file, do this:
 
 * Windows
   1. You need to open command line, run `CTRL + R` and write `cmd`.
-  2. Navigate to your RSS Guard installation folder, `cd C:\Programs\rssguard\'. This is the folder which contains `rssguard.exe`.
+  2. Navigate to your RSS Guard installation folder, `cd C:\Programs\rssguard\`. This is the folder which contains `rssguard.exe`.
   3. Enter `rssguard.exe > log.txt 2>&1`. RSS Guard will now start.
   4. Now try to simulate your problem.
   5. Attach generated `log.txt` file to your bug report.

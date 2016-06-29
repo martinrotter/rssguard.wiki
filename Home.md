@@ -10,6 +10,7 @@ RSS Guard uses semantic versioning. The versioning scheme is `X.Y.Z`, where:
 * `X` marks major release version. This number will change very rarely and indicates critical new changes breaking backward compatibility.
 * `Y` indicates that there is new major feature available.
 * `Z` indicates that there are newly fixed bugs or small features introduced.
+
 - - -
 Issue reporting
 ---------------

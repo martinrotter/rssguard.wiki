@@ -77,7 +77,6 @@ On the server:
 
 Now your RSS Guard server instance is ready and running. It will check for new messages periodically and store them to MariaDB SQL server. This RSS Guard instance does not use any GUI elements, it should not display any windows, dialogs, whatever. You can quit this RSS Guard non-gui instance by simply killing it or (if you want to close it peacefully) by running RSS Guard again with `-q` switch.
 
-
 Now, you need to setup your client. On the client machine:
 
 1. Install and launch RSS Guard.

@@ -64,7 +64,7 @@ data\config\config.ini
 ```
 This is fully-portable mode.
 
-Server/client cron-like mode
+Server/client cron-like mode (Not yet implemented!!!)
 ----------------------------
 RSS Guard supports server/client mode which enables you to fetch your message to your data server and then use those data and view them in another RSS Guard instance.
 

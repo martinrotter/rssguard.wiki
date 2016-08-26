@@ -54,7 +54,7 @@ To redirect debug output of RSS Guard to log file, do this:
 
 Portable setup
 --------------
-RSS Guard checks "home directory" (this is "C:\Users\<user>\" directory on Windows) for existence of file:
+RSS Guard checks "home directory" (this is `C:\Users\<user>\` directory on Windows) for existence of file:
 ```
 .rssguard\data\config\config.ini
 ```

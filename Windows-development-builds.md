@@ -1,1 +1,4 @@
-aaahttps://transfer.sh/eOBch/rssguard-win32.7z
+### Here you can find automatically compiled builds for MS Windows.
+Note that download links expire after 14 days. Newest builds are always located at the bottom of the list.
+***
+

@@ -1,4 +1,4 @@
-Welcome to RSS Guard wiki! Please, make yourself comfortable here.
+Welcome to RSS Guard wiki! Please, make yourself comfortable here. Check right sidebar to see sections of this Wiki.
 
 Contacts
 --------

@@ -1,6 +1,7 @@
 ## Information
 * [Basic info](Home)
 * [Features](Features)
+* [Generating debug log file](Generating-debug-log-file)
 
 ## Downloads & builds
 * [Official downloads](Official-downloads)

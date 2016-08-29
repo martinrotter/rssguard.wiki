@@ -3,3 +3,4 @@ Note that download links expire after 14 days. Newest builds are always located 
 ***
 
 https://transfer.sh/IPi6o/rssguard-win32.7z
+https://transfer.sh/38bjU/rssguard-win32.7z

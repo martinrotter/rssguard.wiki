@@ -3,6 +3,40 @@ RSS Guard
 
 Welcome to RSS Guard wiki! Please, make yourself comfortable here.
 
+Contacts
+--------
+* [author's e-mail](mailto:rotter.martinos@gmail.com),
+* [IRC channel at freenode](http://webchat.freenode.net/?channels=#rssguard) (My nick is #skunkos, I am not available on IRC all day long.).
+
+Donate
+------
+You can [support RSS Guard with tiny amounts of money via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XMWPLPK893VH4).
+
+[![Support RSS Guard now.](http://manlybeachrunningclub.com/wp-content/uploads/2015/01/paypal-donate-button115.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XMWPLPK893VH4)
+
+People who donated:
+
+* Zdenek S. (Sweden)
+* Eloi Garibaldi B.
+* Jacob S.
+
+I say "thank you" for all your support, donators.
+
+Feeds & Videos
+-----
+* [video channel at YouTube](http://www.youtube.com/playlist?list=PL-75mFFA3wujyMyea6W1qJEV_ulh6433j),
+* [screenshots](https://drive.google.com/folderview?id=0B8XNkQ-jUoBYdVRSNm1kQ3BUMzQ&usp=sharing).
+
+Thanks to
+-----
+* **Elbert Pol** - huge contrubutions, including translating and testing in OS/2 environment.
+* **Asen Anastassov** - testing, providing great feedback.
+* **eson** - rock-solid translation into Sweden language.
+
+Philosophy
+----------
+RSS Guard tends to be independent software. It's free, it's open-source. RSS Guard accepts donations but only to SUPPORT its development.
+
 Versioning
 ----------
 RSS Guard uses semantic versioning. The versioning scheme is `X.Y.Z`, where:

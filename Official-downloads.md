@@ -1,1 +1,1 @@
-fff
+Official downloads are available [here](https://github.com/martinrotter/rssguard/releases). Windows exe/7zip packages are published automatically when new RSS Guard version is released. Mac OS X dmg archives are sometimes published too, but not regularly. You can always obtain latest [development build](Mac-OS-X-development-builds).

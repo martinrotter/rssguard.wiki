@@ -1,10 +1,10 @@
 ## Information
 * [Basic info](Home)
-* [Features](Features.md)
+* [Features](Features)
 
 ## Downloads & builds
-* [Official downloads](Official-downloads.md)
+* [Official downloads](Official-downloads)
 * Development builds
-   * [Linux](Linux-downloads.md)
-   * [Mac OS X](Mac-OS-X-development-builds.md)
-   * [Windows](Windows-development-builds.md)
+   * [Linux](Linux-development-builds)
+   * [Mac OS X](Mac-OS-X-development-builds)
+   * [Windows](Windows-development-builds)

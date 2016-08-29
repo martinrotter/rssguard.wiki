@@ -1,6 +1,3 @@
-RSS Guard
-=========
-
 Welcome to RSS Guard wiki! Please, make yourself comfortable here.
 
 Contacts

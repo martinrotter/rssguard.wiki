@@ -1,3 +1,5 @@
-Basic info
-Windows development builds
-Mac OS X development builds
+* Basic info
+* Official downloads
+* Development builds
+   * Mac OS X
+   * Windows

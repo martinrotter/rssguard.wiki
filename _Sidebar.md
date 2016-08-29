@@ -1,5 +1,5 @@
 ## Information
-* [Basic info](Basic-info)
+* [Basic info](Home)
 * [Features](Features.md)
 
 ## Downloads & builds

@@ -6,5 +6,5 @@
 * [Official downloads](Official-downloads.md)
 * Development builds
    * [Linux](Linux-downloads.md)
-   * [Mac OS X](Mac-os-x-downloads.md)
-   * [Windows](Windows-downloads.md)
+   * [Mac OS X](Mac-OS-X-development-builds.md)
+   * [Windows](Windows-development-builds.md)

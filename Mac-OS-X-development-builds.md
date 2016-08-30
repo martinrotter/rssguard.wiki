@@ -3,6 +3,9 @@ Note that download links expire after 14 days. Newest builds are always located 
 ***
 
 https://transfer.sh/5vGFN/rssguard-osx.dmg
+
 https://transfer.sh/v79yt/rssguard-osx.dmg
+
 https://transfer.sh/U4ySZ/rssguard-osx.dmg
+
 https://transfer.sh/4qn6A/rssguard-osx.dmg

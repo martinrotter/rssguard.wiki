@@ -9,3 +9,4 @@ https://transfer.sh/v79yt/rssguard-osx.dmg
 https://transfer.sh/U4ySZ/rssguard-osx.dmg
 
 https://transfer.sh/4qn6A/rssguard-osx.dmg
+

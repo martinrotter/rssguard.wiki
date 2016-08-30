@@ -1,3 +1,5 @@
+## This functionality is not yet available. This is only a draft.
+
 RSS Guard supports server/client mode which enables you to fetch your message to your data server and then use those data and view them in another RSS Guard instance.
 
 On the server:

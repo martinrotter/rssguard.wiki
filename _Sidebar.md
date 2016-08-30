@@ -2,6 +2,7 @@
 * [Basic info](Home)
 * [Features](Features)
 * [Generating debug log file](Generating-debug-log-file)
+* [How to compile RSS Guard](How-to-compile)
 * [Client/server cron-like mode](Server-client-cron-mode)
 
 ## Downloads & builds

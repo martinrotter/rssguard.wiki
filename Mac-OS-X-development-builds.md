@@ -14,3 +14,5 @@ https://transfer.sh/zviT4/rssguard-osx.dmg
 
 https://transfer.sh/XtNIc/rssguard-osx.dmg
 
+https://transfer.sh/mxIzz/rssguard-osx.dmg
+

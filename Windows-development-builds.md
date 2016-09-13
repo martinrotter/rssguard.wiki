@@ -24,3 +24,5 @@ https://transfer.sh/hSxu4/rssguard-win32.7z
 
 https://transfer.sh/UXWWc/rssguard-win32.7z
 
+https://transfer.sh/b9Rya/rssguard-win32.7z
+

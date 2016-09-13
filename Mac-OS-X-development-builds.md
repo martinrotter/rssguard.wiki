@@ -22,3 +22,5 @@ https://transfer.sh/PVVxx/rssguard-osx.dmg
 
 https://transfer.sh/ejeaw/rssguard-osx.dmg
 
+https://transfer.sh/JT7Ds/rssguard-osx.dmg
+

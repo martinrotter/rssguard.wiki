@@ -32,3 +32,5 @@ https://transfer.sh/YFAfR/rssguard-osx.dmg
 
 https://transfer.sh/9Y3aI/rssguard-osx.dmg
 
+https://transfer.sh/geosG/rssguard-osx.dmg
+

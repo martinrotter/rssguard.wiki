@@ -40,3 +40,5 @@ https://transfer.sh/NIv73/rssguard-win32.7z
 
 https://transfer.sh/YhYas/rssguard-win32.7z
 
+https://transfer.sh/QAQHT/rssguard-win32.7z
+

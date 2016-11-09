@@ -50,3 +50,4 @@ https://transfer.sh/11f5DV/rssguard-3.3.6-44b9712-osx.dmg
 
 
 
+

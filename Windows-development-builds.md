@@ -90,3 +90,5 @@ https://transfer.sh/PT3q9/rssguard-3.3.6-1b143d5-win32.7z
 
 https://transfer.sh/16i8EV/rssguard-3.3.6-202bc47-nowebengine-win32.7z
 
+https://transfer.sh/71nhr/rssguard-3.3.6-202bc47-win32.7z
+

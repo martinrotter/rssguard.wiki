@@ -71,3 +71,5 @@ https://transfer.sh/mQbUb/rssguard-3.3.6-dc6b5b6-osx.dmg
 
 https://transfer.sh/3GA55/rssguard-3.3.6-79c4e57-osx.dmg
 
+https://transfer.sh/QtdPD/rssguard-3.3.6-bebec8b-osx.dmg
+

@@ -13,9 +13,10 @@ You can [support RSS Guard with tiny amounts of money via PayPal](https://www.pa
 
 People who donated:
 
-* Zdenek S. (Sweden)
+* Zdenek S.,
 * Eloi Garibaldi B.
-* Jacob S.
+* Jacob S.,
+* Michael S.
 
 I say "thank you" for all your support, donators.
 

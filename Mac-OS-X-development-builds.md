@@ -113,3 +113,5 @@ https://transfer.sh/1ueZj/rssguard-3.3.7-91edb4d-osx.dmg
 
 https://transfer.sh/12JDit/rssguard-3.3.7-e88feff-osx.dmg
 
+https://transfer.sh/12cxR8/rssguard-3.4.0-4541ff5-osx.dmg
+

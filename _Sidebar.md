@@ -6,6 +6,7 @@
 
 ## Downloads & builds
 * [Official downloads](Official-downloads)
+* [Unofficial downloads](Unofficial-downloads)
 * Development builds
    * [Linux](Linux-development-builds)
    * [Mac OS X](Mac-OS-X-development-builds)

@@ -2,4 +2,4 @@ Unofficial download locations are not maintained by RSS Guard authors, they are 
 
 
 Linux:
-* [Ubuntu](https://www.ubuntuupdates.org/package/getdeb_apps/yakkety/apps/getdeb/rssguard).
+* [GetDeb/Ubuntu](http://www.getdeb.net/app/RSS%20Guard).

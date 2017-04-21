@@ -169,3 +169,4 @@ https://transfer.sh/iNUy8/rssguard-3.4.0-0b80e9e-unix-mac.zip
 https://transfer.sh/nyyYu/rssguard-3.4.0-e2fa0ae-unix-mac.zip
 
 
+

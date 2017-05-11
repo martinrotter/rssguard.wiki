@@ -203,3 +203,4 @@ https://transfer.sh/NisVA/rssguard-3.4.1-905d3c5-unix-mac.zip
 https://transfer.sh/Hp2iz/rssguard-3.4.1-0773db7-unix-mac.zip
 https://transfer.sh/PBcp5/rssguard-3.4.1-144bd94-unix-mac.zip
 https://transfer.sh/DSiHW/rssguard-3.4.1-b99acea-unix-mac.zip
+https://transfer.sh/eXwge/rssguard-3.4.1-73925b6-unix-mac.zip

@@ -2,10 +2,7 @@ RSS Guard is simple (yet powerful) feed reader. It is able to fetch the most kno
 
 * Windows Vista and newer,
 * GNU/Linux,
-* Mac OS X,
-* xBSD (possibly),
-* Android (possibly),
-* other platforms supported by Qt.
+* Mac OS X.
 
 RSS Guard is written in C++. It is pretty fast even with tons of messages loaded. The core features are:
 
@@ -14,7 +11,7 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
     * ownCloud News (from RSS Guard 3.1.0).
 * multiplatformity,
 * support for all feed formats,
-* simple internal Chromium-based web viewer,
+* simple internal Chromium-based web viewer (or alternative version with simpler and more lightweight internal viewer),
 * simplicity,
 * import/export of feeds to/from OPML 2.0,
 * downloader with own tab and support for up to 6 parallel downloads,
@@ -23,11 +20,12 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
 * feed metadata fetching including icons,
 * no crazy dependencies,
 * ability to cleanup internal message database with various options,
+* ability to tweak columns in displayed list of messages,
 * enhanced feed auto-updating with separate time intervals,
 * multiple data backend support,
     * SQLite (in-memory DBs too),
     * MySQL.
-* is able to specify target database by its name (MySQL backend),
+* ability to specify target database by its name (MySQL backend),
 * “portable” mode support with clever auto-detection,
 * feed categorization,
 * drap-n-drop for feed list,
@@ -35,7 +33,7 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
 * full support of podcasts (both RSS & ATOM),
 * ability to backup/restore database or settings,
 * fully-featured recycle bin,
-* can be fully controlled via keyboard,
+* can be controlled via keyboard,
 * feed authentication (Digest-MD5, BASIC, NTLM-2),
 * handles tons of messages & feeds,
 * sweet look & feel,

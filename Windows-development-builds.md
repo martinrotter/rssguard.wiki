@@ -318,3 +318,4 @@ https://transfer.sh/K9YYt/rssguard-3.4.1-f01de0b-nowebengine-win32.7z
 https://transfer.sh/BLTRw/rssguard-3.4.1-f01de0b-win32.7z
 https://transfer.sh/PbJLA/rssguard-3.4.1-972dd86-nowebengine-win32.7z
 https://transfer.sh/pS8Rg/rssguard-3.4.1-972dd86-win32.7z
+https://transfer.sh/YqEuz/rssguard-3.4.1-a159d8c-nowebengine-win32.7z

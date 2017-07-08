@@ -233,3 +233,4 @@ https://transfer.sh/KvjgA/rssguard-3.4.1-7c79b89-mac.zip
 https://transfer.sh/R4Jdz/RSS-Guard.dmg
 https://transfer.sh/iaJFf/RSS-Guard.dmg
 https://transfer.sh/Pwv5g/RSS-Guard.dmg
+https://transfer.sh/16f6KA/RSS-Guard.dmg

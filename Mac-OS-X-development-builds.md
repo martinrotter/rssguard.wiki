@@ -238,3 +238,4 @@ Could not save metadata
 
 https://transfer.sh/guy6q/RSS-Guard.dmg
 https://transfer.sh/noTna/RSS-Guard.dmg
+

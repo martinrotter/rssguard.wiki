@@ -367,3 +367,5 @@ https://transfer.sh/sjh7a/rssguard-3.4.1-dcfa6fd-win32.7z
 https://transfer.sh/SREWM/rssguard-3.4.1-dcfa6fd-win32.exe
 https://transfer.sh/Rxdb7/rssguard-3.4.1-e41dbbf-win32.7z
 https://transfer.sh/j1Pms/rssguard-3.4.1-e41dbbf-win32.exe
+https://transfer.sh/Gu943/rssguard-3.4.1-15e83eb-win32.7z
+https://transfer.sh/ewxEL/rssguard-3.4.1-15e83eb-win32.exe

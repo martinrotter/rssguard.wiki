@@ -461,3 +461,5 @@ Could not save metadata
 
 Could not save metadata
 
+https://transfer.sh/h7DMK/rssguard-3.4.2-6e6646d-nowebengine-win32.7z
+https://transfer.sh/vzqPP/rssguard-3.4.2-6e6646d-nowebengine-win32.exe

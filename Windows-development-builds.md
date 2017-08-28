@@ -469,3 +469,5 @@ https://transfer.sh/p4G7B/rssguard-3.4.2-79e1c9d-win32.7z
 https://transfer.sh/As4cK/rssguard-3.4.2-79e1c9d-win32.exe
 https://transfer.sh/erCKS/rssguard-3.4.2-070bb7a-nowebengine-win32.7z
 https://transfer.sh/wvsM1/rssguard-3.4.2-070bb7a-nowebengine-win32.exe
+https://transfer.sh/14DKXe/rssguard-3.4.2-070bb7a-win32.7z
+https://transfer.sh/UWbpc/rssguard-3.4.2-070bb7a-win32.exe

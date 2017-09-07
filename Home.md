@@ -16,7 +16,8 @@ People who donated:
 * Zdenek S.,
 * Eloi Garibaldi B.
 * Jacob S.,
-* Michael S.
+* Michael S.,
+* Johannes F.
 
 I say "thank you" for all your support, donators.
 

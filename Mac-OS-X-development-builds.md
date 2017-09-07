@@ -3,3 +3,5 @@ Note that download links expire after 14 days. Newest builds are always located 
 ***
 
 https://transfer.sh/SiU1R/RSS-Guard.dmg
+https://transfer.sh/c0gRn/RSS-Guard.dmg
+

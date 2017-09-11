@@ -6,7 +6,7 @@
 
 ## Downloads & builds
 * [Official downloads](Official-downloads)
-* [Downloads file naming](Download-file-naming.md)
+* [Downloads file naming](Download-file-naming)
 * [Unofficial downloads](Unofficial-downloads)
 * Development builds
    * [Linux](Linux-development-builds)

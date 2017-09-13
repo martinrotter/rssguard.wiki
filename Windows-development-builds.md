@@ -561,3 +561,5 @@ https://transfer.sh/SlU57/rssguard-3.4.3-3e4b238-nowebengine-win64.exe
 https://transfer.sh/rZPaE/rssguard-3.4.3-3e4b238-win64.exe
 
 https://transfer.sh/V3Fya/rssguard-3.4.3-49fda7a-nowebengine-win64.exe
+
+https://transfer.sh/B0qMv/rssguard-3.4.3-49fda7a-win64.exe

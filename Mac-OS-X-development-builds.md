@@ -39,3 +39,5 @@ https://transfer.sh/dG54G/RSS-Guard.dmg
 
 https://transfer.sh/6L4X9/RSS-Guard.dmg
 
+https://transfer.sh/87FzN/RSS-Guard.dmg
+

@@ -77,3 +77,5 @@ https://transfer.sh/aZVUO/RSS-Guard.dmg
 
 
 
+https://transfer.sh/Z2lLt/RSS-Guard.dmg
+

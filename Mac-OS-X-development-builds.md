@@ -81,3 +81,5 @@ https://transfer.sh/Z2lLt/RSS-Guard.dmg
 
 https://transfer.sh/vrfPo/RSS-Guard.dmg
 
+https://transfer.sh/NCcOh/RSS-Guard.dmg
+

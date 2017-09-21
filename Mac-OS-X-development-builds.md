@@ -71,3 +71,5 @@ https://transfer.sh/PhDtt/RSS-Guard.dmg
 
 https://transfer.sh/hYTC9/RSS-Guard.dmg
 
+https://transfer.sh/gsP7l/RSS-Guard.dmg
+

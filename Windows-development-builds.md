@@ -711,3 +711,5 @@ https://transfer.sh/A4o8M/rssguard-3.4.3-51a7573-nowebengine-win64.7z
 https://transfer.sh/SEjlM/rssguard-3.4.3-51a7573-nowebengine-win64.exe
 https://transfer.sh/VYOF9/rssguard-3.4.3-51a7573-win64.7z
 https://transfer.sh/Rca65/rssguard-3.4.3-51a7573-win64.exe
+https://transfer.sh/jJUcz/rssguard-3.4.3-2f8846b-nowebengine-win64.7z
+https://transfer.sh/d1u4A/rssguard-3.4.3-2f8846b-nowebengine-win64.exe

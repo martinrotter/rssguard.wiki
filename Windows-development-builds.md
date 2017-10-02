@@ -722,3 +722,5 @@ https://transfer.sh/QU1y3/rssguard-3.4.3-3e74e54-win64.exe
 https://transfer.sh/mSOJW/rssguard-3.4.3-aa4157e-nowebengine-win64.7z
 Could not save metadata
 
+https://transfer.sh/1wsDg/rssguard-3.4.3-aa4157e-win64.7z
+https://transfer.sh/xiKxQ/rssguard-3.4.3-aa4157e-win64.exe

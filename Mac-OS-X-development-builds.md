@@ -121,3 +121,5 @@ https://transfer.sh/xpfUx/RSS-Guard.dmg
 
 https://transfer.sh/aZyau/RSS-Guard.dmg
 
+https://transfer.sh/Eskyr/RSS-Guard.dmg
+

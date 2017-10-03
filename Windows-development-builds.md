@@ -743,3 +743,5 @@ https://transfer.sh/pPE6R/rssguard-3.4.3-27faa7d-win64.exe
 Could not save file
 
 https://transfer.sh/kVWyC/rssguard-3.4.3-a643307-nowebengine-win64.exe
+https://transfer.sh/MWXae/rssguard-3.4.3-a643307-win64.7z
+https://transfer.sh/ionHZ/rssguard-3.4.3-a643307-win64.exe

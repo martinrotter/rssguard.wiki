@@ -131,3 +131,5 @@ https://transfer.sh/4WizH/RSS-Guard.dmg
 
 https://transfer.sh/k3nbm/RSS-Guard.dmg
 
+https://transfer.sh/dgw2o/RSS-Guard.dmg
+

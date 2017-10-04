@@ -760,3 +760,5 @@ https://transfer.sh/bBnRb/rssguard-3.4.3-8a7ca6b-win64.exe
 Could not save file
 
 https://transfer.sh/gDUZm/rssguard-3.4.3-8f051db-nowebengine-win64.exe
+https://transfer.sh/lPE7G/rssguard-3.4.3-8f051db-win64.7z
+https://transfer.sh/WW3qP/rssguard-3.4.3-8f051db-win64.exe

@@ -2,7 +2,8 @@ RSS Guard is simple (yet powerful) feed reader. It is able to fetch the most kno
 
 * Windows Vista and newer,
 * GNU/Linux,
-* Mac OS X.
+* Mac OS X,
+* Android (coming soon).
 
 RSS Guard is written in C++. It is pretty fast even with tons of messages loaded. The core features are:
 

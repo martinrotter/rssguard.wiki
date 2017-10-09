@@ -1,8 +1,5 @@
 ### Here you can find automatically compiled builds for MS Windows.
 Note that download links expire after 14 days. Newest builds are always located at the bottom of the list. This list contains RSS Guard builds WITH and WITHOUT Qt WebEngine module.
-
-**Note that you must have Qt installed before running these builds. Install it via Homebrew.**
-
 ***
 
 https://transfer.sh/IPi6o/rssguard-win32.7z

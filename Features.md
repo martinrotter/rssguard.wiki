@@ -9,7 +9,8 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
 
 * **support for online feed synchronization via plugins**,
     * Tiny Tiny RSS (from RSS Guard 3.0.0),
-    * ownCloud News (from RSS Guard 3.1.0).
+    * ownCloud News (from RSS Guard 3.1.0),
+    * Inoreader (from RSS Guard 3.4.3).
 * multiplatformity,
 * support for all feed formats,
 * simple internal Chromium-based web viewer (or alternative version with simpler and more lightweight internal viewer),

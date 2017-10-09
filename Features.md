@@ -35,7 +35,7 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
 * ability to backup/restore database or settings,
 * fully-featured recycle bin,
 * can be controlled via keyboard,
-* feed authentication (Digest-MD5, BASIC, NTLM-2),
+* feed authentication (BASIC),
 * handles tons of messages & feeds,
 * sweet look & feel,
 * fully adjustable toolbars (changeable buttons and style),

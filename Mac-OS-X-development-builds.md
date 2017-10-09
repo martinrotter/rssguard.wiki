@@ -171,3 +171,7 @@ https://transfer.sh/4BpYj/RSS-Guard.dmg
 
 https://transfer.sh/7DSMe/RSS-Guard.dmg
 
+https://transfer.sh/dPJf2/RSS-Guard.dmg
+
+https://transfer.sh/13CTAN/rssguard-3.4.3-cc66e17-mac.zip
+

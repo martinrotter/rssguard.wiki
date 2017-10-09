@@ -187,3 +187,7 @@ https://transfer.sh/c8Flw/rssguard.dmg
 
 https://transfer.sh/csfrj/rssguard-3.4.3-356f506-mac.zip
 
+https://transfer.sh/GPSL2/Guard.dmg
+
+https://transfer.sh/aS9Jk/rssguard-3.4.3-623379c-mac.zip
+

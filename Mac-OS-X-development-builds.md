@@ -222,3 +222,8 @@ https://transfer.sh/aNFpC/RSS-Guard.dmg
 
 https://transfer.sh/LojSU/rssguard-3.5.1-3ac6361-mac.zip
 
+https://transfer.sh/LpeDW/RSS-Guard.dmg
+
+Could not save file
+
+

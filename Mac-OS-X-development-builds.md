@@ -209,3 +209,8 @@ https://transfer.sh/3FfMK/RSS-Guard.dmg
 
 https://transfer.sh/7WSRV/rssguard-3.5.0-252e42f-mac.zip
 
+Could not save file
+
+
+https://transfer.sh/wpjl7/rssguard-3.5.0-3a3c715-mac.zip
+

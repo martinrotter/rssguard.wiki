@@ -883,3 +883,5 @@ https://transfer.sh/10OW8v/rssguard-3.5.1-ac53647-win64.exe
 Could not save file
 
 https://transfer.sh/gH2Ig/rssguard-3.5.1-c759c0d-win64.exe
+https://transfer.sh/19gbp/rssguard-3.5.1-870c90f-win64.7z
+https://transfer.sh/upZEy/rssguard-3.5.1-870c90f-win64.exe

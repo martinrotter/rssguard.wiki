@@ -923,3 +923,6 @@ https://transfer.sh/8pPQf/rssguard-3.5.1-ed5d7ea-nowebengine-win64.7z
 https://transfer.sh/MFTJB/rssguard-3.5.1-ed5d7ea-nowebengine-win64.exe
 https://transfer.sh/BdZQN/rssguard-3.5.1-37db583-nowebengine-win64.7z
 https://transfer.sh/DuzbT/rssguard-3.5.1-37db583-nowebengine-win64.exe
+https://transfer.sh/St5RO/rssguard-3.5.1-37db583-win64.7z
+Could not save file
+

@@ -1,7 +1,5 @@
 ### Here you can find automatically compiled builds for Mac OS X.
 Note that download links expire after 14 days. Newest builds are always located at the bottom of the list.
-
-**Note that you must have Qt installed before running these builds. Install it via Homebrew.**
 ***
 
 https://transfer.sh/SiU1R/RSS-Guard.dmg

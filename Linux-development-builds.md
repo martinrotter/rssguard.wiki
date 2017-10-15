@@ -6,3 +6,4 @@ https://transfer.sh/tkpwF/RSS_Guard-x86_64.AppImage-37db583\n
 https://transfer.sh/LJyb8/rssguard-8e78f60-linux.AppImage
 https://transfer.sh/zyBnl/rssguard-8e78f60-nowebengine-linux.AppImage
 https://transfer.sh/sgMj3/rssguard-3619250-linux.AppImage
+https://transfer.sh/waDQ0/rssguard-3619250-nowebengine-linux.AppImage

@@ -2,3 +2,4 @@
 Note that download links expire after 14 days. Newest builds are always located at the bottom of the list. These builds are generated in [AppImage](https://appimage.org/) format.
 ***
 https://transfer.sh/PPbRx/RSS_Guard-x86_64.AppImage-37db583\n
+https://transfer.sh/tkpwF/RSS_Guard-x86_64.AppImage-37db583\n

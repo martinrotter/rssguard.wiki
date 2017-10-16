@@ -333,3 +333,5 @@ https://transfer.sh/fZ4H3/rssguard-9748e0c-nowebengine-mac.dmg
 
 https://transfer.sh/BEThl/rssguard-9748e0c-mac.dmg
 
+https://transfer.sh/oXmuV/rssguard-a10a78a-mac.dmg
+

@@ -327,3 +327,5 @@ https://transfer.sh/1TVEa/rssguard-e8604bf-mac.AppImage
 
 https://transfer.sh/g3mQL/rssguard-411aed7-nowebengine-mac.AppImage
 
+https://transfer.sh/kZR4v/rssguard-411aed7-mac.AppImage
+

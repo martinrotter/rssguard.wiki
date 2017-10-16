@@ -8,3 +8,4 @@ https://transfer.sh/zyBnl/rssguard-8e78f60-nowebengine-linux.AppImage
 https://transfer.sh/sgMj3/rssguard-3619250-linux.AppImage
 https://transfer.sh/waDQ0/rssguard-3619250-nowebengine-linux.AppImage
 https://transfer.sh/h5IQV/rssguard-ccd8f5d-nowebengine-linux.AppImage
+https://transfer.sh/BFuR3/rssguard-ccd8f5d-linux.AppImage

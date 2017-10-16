@@ -10,3 +10,5 @@ The structure of these filenames is quite trivial and easily understandable for 
  * `<commit>` = `7bad9d1` (This describes the [Git commit](https://git-scm.com/docs/git-commit) used for the file. Whenever developers do some change to source code, that change gets assigned special ID, this is the ID.),
  * `<platform>` = `win32` (This is the target platform which the application can run on.),
  * `<fileformat>` = `exe` (This is self-explanatory.).
+
+Note that very similar file naming scheme is used for auto-generated builds for Linux and Mac OS.

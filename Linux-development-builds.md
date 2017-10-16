@@ -15,3 +15,4 @@ https://transfer.sh/FqtZ2/rssguard-411aed7-nowebengine-linux.AppImage
 https://transfer.sh/QxhrY/rssguard-411aed7-linux.AppImage
 https://transfer.sh/Q6HWX/rssguard-9748e0c-nowebengine-linux.AppImage
 https://transfer.sh/dRYQC/rssguard-9748e0c-linux.AppImage
+https://transfer.sh/10iCTG/rssguard-a10a78a-nowebengine-linux.AppImage

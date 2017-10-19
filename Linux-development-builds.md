@@ -33,3 +33,4 @@ https://transfer.sh/AHcg2/rssguard-298e940-linux64.AppImage
 https://transfer.sh/12Poyi/rssguard-298e940-nowebengine-linux64.AppImage
 https://transfer.sh/2pm23/rssguard-bd73882-nowebengine-linux64.AppImage
 https://transfer.sh/q00fw/rssguard-bd73882-linux64.AppImage
+https://transfer.sh/SHByo/rssguard-d93c9dc-linux64.AppImage

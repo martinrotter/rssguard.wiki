@@ -26,3 +26,4 @@ https://transfer.sh/xEpAI/rssguard-1fbdfc7-linux64.AppImage
 https://transfer.sh/QuIIK/rssguard-5d51b8d-nowebengine-linux64.AppImage
 https://transfer.sh/OSWdN/rssguard-5d51b8d-linux64.AppImage
 https://transfer.sh/OxWMx/rssguard-b072d41-nowebengine-linux64.AppImage
+https://transfer.sh/ne4yb/rssguard-b072d41-linux64.AppImage

@@ -60,3 +60,4 @@ https://transfer.sh/12eyv/rssguard-af01e5b-linux64.AppImage
 https://transfer.sh/1DZvQ/rssguard-af01e5b-linux64.AppImage
 https://transfer.sh/ZBQkb/rssguard-af01e5b-nowebengine-linux64.AppImage
 
+

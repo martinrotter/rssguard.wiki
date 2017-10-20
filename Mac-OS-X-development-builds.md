@@ -425,3 +425,5 @@ https://transfer.sh/mnaPT/rssguard-2264298-nowebengine-mac.dmg
 
 https://transfer.sh/FQ7HY/rssguard-2264298-mac.dmg
 
+https://transfer.sh/ZPmeS/rssguard-56d5b70-nowebengine-mac.dmg
+

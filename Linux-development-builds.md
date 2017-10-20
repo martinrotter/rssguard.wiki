@@ -50,3 +50,4 @@ https://transfer.sh/12eyv/rssguard-af01e5b-linux64.AppImage
 
 
 
+

@@ -1028,3 +1028,6 @@ https://transfer.sh/FvtLm/rssguard-3.5.3-ddb4505-nowebengine-win64.7z
 https://transfer.sh/OigRE/rssguard-3.5.3-ddb4505-nowebengine-win64.exe
 https://transfer.sh/b8sHg/rssguard-3.5.3-ddb4505-win64.7z
 https://transfer.sh/rxJAw/rssguard-3.5.3-ddb4505-win64.exe
+https://transfer.sh/1XFS6/rssguard-3.5.3-d8c2f7b-nowebengine-win64.7z
+Could not save file
+

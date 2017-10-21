@@ -1033,3 +1033,5 @@ Could not save file
 
 https://transfer.sh/rIn5J/rssguard-3.5.3-d8c2f7b-win64.7z
 https://transfer.sh/QtZEI/rssguard-3.5.3-d8c2f7b-win64.exe
+https://transfer.sh/qfQAF/rssguard-3.5.3-4bce95c-nowebengine-win64.7z
+https://transfer.sh/UYclU/rssguard-3.5.3-4bce95c-nowebengine-win64.exe

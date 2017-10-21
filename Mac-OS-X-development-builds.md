@@ -451,3 +451,5 @@ https://transfer.sh/145snC/rssguard-4bce95c-mac.dmg
 
 https://transfer.sh/5sJK3/rssguard-1c61c4f-nowebengine-mac.dmg
 
+https://transfer.sh/Mv6yo/rssguard-1c61c4f-mac.dmg
+

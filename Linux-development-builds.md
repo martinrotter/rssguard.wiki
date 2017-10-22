@@ -79,3 +79,4 @@ https://transfer.sh/ZBQkb/rssguard-af01e5b-nowebengine-linux64.AppImage
 
 
 
+https://transfer.sh/zWhaf/rssguard-3625675-nowebengine-linux64.AppImage

@@ -108,3 +108,4 @@ https://transfer.sh/LZIc0/rssguard-74ce8a6-linux64.AppImage
 https://transfer.sh/YvKwk/rssguard-8f7c42b-linux64.AppImage
 https://transfer.sh/si1Ku/rssguard-8f7c42b-nowebengine-linux64.AppImage
 https://transfer.sh/9nTi5/rssguard-72864f7-nowebengine-linux64.AppImage
+https://transfer.sh/eYiHm/rssguard-72864f7-linux64.AppImage

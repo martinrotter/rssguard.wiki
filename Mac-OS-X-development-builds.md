@@ -479,3 +479,5 @@ https://transfer.sh/K8lVj/rssguard-35bb9c9-mac.dmg
 
 https://transfer.sh/j2ElD/rssguard-ad36c34-nowebengine-mac.dmg
 
+https://transfer.sh/pw7lX/rssguard-ad36c34-mac.dmg
+

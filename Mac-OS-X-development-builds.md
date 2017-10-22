@@ -505,3 +505,5 @@ https://transfer.sh/2U6PY/rssguard-bb20cb3-nowebengine-mac.dmg
 
 https://transfer.sh/JfWPe/rssguard-bb20cb3-mac.dmg
 
+https://transfer.sh/D3MRa/rssguard-8f7c42b-nowebengine-mac.dmg
+

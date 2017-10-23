@@ -541,3 +541,5 @@ https://transfer.sh/eS4aC/rssguard-fc1f821-nowebengine-mac64.dmg
 
 https://transfer.sh/dhZoL/rssguard-fc1f821-mac64.dmg
 
+https://transfer.sh/11yLdJ/rssguard-c037f89-mac64.dmg
+

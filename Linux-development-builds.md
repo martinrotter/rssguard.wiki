@@ -122,3 +122,4 @@ https://transfer.sh/Jhw1A/rssguard-f6ed84b-linux64.AppImage
 https://transfer.sh/JR614/rssguard-b69a615-nowebengine-linux64.AppImage
 https://transfer.sh/eQZIM/rssguard-b69a615-linux64.AppImage
 https://transfer.sh/mtrrd/rssguard-fc1f821-linux64.AppImage
+https://transfer.sh/cXIph/rssguard-fc1f821-nowebengine-linux64.AppImage

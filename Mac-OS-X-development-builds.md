@@ -537,3 +537,5 @@ https://transfer.sh/vsNrs/rssguard-b69a615-nowebengine-mac64.dmg
 
 https://transfer.sh/FHbZu/rssguard-b69a615-mac64.dmg
 
+https://transfer.sh/eS4aC/rssguard-fc1f821-nowebengine-mac64.dmg
+

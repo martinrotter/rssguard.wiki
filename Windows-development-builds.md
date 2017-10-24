@@ -1099,3 +1099,5 @@ https://transfer.sh/12NZMP/rssguard-3.5.5-5b6edd4-nowebengine-win64.7z
 https://transfer.sh/DMh4E/rssguard-3.5.5-5b6edd4-nowebengine-win64.exe
 https://transfer.sh/41tQh/rssguard-3.5.5-5b6edd4-win64.7z
 https://transfer.sh/jCHh9/rssguard-3.5.5-5b6edd4-win64.exe
+  f r o m   p o w e r s h e l l   h t t p s : / / t r a n s f e r . s h / 1 5 M D B z / r s s g u a r d - 3 . 5 . 5 - b 2 8 c 8 c 5 - n o w e b e n g i n e - w i n 6 4 . 7 z    
+ 

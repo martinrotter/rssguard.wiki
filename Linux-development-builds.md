@@ -35,3 +35,4 @@ Note that download links expire after 14 days. Newest builds are always located 
 | 10-25-2017 08:25:10 | [3fc911f](https://github.com/martinrotter/rssguard/commit/3fc911f) | [transfer.sh](https://transfer.sh/8O7MS/rssguard-3fc911f-nowebengine-linux64.AppImage) | false |  
 | 10-25-2017 08:26:52 | [3fc911f](https://github.com/martinrotter/rssguard/commit/3fc911f) | [transfer.sh](https://transfer.sh/zd6ej/rssguard-3fc911f-linux64.AppImage) | true |  
 | 10-25-2017 09:33:15 | [20c7d06](https://github.com/martinrotter/rssguard/commit/20c7d06) | [transfer.sh](https://transfer.sh/ZsQWJ/rssguard-20c7d06-nowebengine-linux64.AppImage) | false |  
+| 10-25-2017 09:36:24 | [20c7d06](https://github.com/martinrotter/rssguard/commit/20c7d06) | [transfer.sh](https://transfer.sh/tFZ4m/rssguard-20c7d06-linux64.AppImage) | true |  

@@ -48,3 +48,5 @@ Note that download links expire after 14 days. Newest builds are always located 
 | 10-26-2017 11:42:27 UTC | [497a469](https://github.com/martinrotter/rssguard/commit/497a469) | [transfer.sh (exe)](https://transfer.sh/qb1Lr/rssguard-3.5.5-497a469-win64.exe) | true |  
 | 10-26-2017 12:50:03 UTC | [b0b963c](https://github.com/martinrotter/rssguard/commit/b0b963c) | [transfer.sh (7z)](https://transfer.sh/104tzG/rssguard-3.5.5-b0b963c-nowebengine-win64.7z) | false |  
 | 10-26-2017 12:50:42 UTC | [b0b963c](https://github.com/martinrotter/rssguard/commit/b0b963c) | [transfer.sh (exe)](https://transfer.sh/t0M24/rssguard-3.5.5-b0b963c-nowebengine-win64.exe) | false |  
+| 10-26-2017 13:04:20 UTC | [d169b6c](https://github.com/martinrotter/rssguard/commit/d169b6c) | [transfer.sh (7z)](https://transfer.sh/8DOou/rssguard-3.5.5-d169b6c-nowebengine-win64.7z) | false |  
+| 10-26-2017 13:04:57 UTC | [d169b6c](https://github.com/martinrotter/rssguard/commit/d169b6c) | [transfer.sh (exe)](https://transfer.sh/1d2tK/rssguard-3.5.5-d169b6c-nowebengine-win64.exe) | false |  

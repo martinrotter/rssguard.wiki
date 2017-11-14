@@ -8,7 +8,4 @@
 * [Official downloads](Official-downloads)
 * [Download file naming](Download-file-naming)
 * [Unofficial downloads](Unofficial-downloads)
-* Development builds
-   * [Linux](Linux-development-builds)
-   * [Mac OS X](Mac-OS-X-development-builds)
-   * [Windows](Windows-development-builds)
+* [Development builds](Development-builds)

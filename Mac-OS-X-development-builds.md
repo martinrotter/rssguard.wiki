@@ -1,2 +1,3 @@
 | 11-14-2017 07:37:09 | [929e107](https://github.com/martinrotter/rssguard/commit/929e107) | [transfer.sh]() | false |  
 | 11-14-2017 07:37:16 | [929e107](https://github.com/martinrotter/rssguard/commit/929e107) | [transfer.sh]() | true |  
+| 11-14-2017 07:54:32 | [b68e388](https://github.com/martinrotter/rssguard/commit/b68e388) | [transfer.sh]() | true |  

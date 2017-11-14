@@ -72,3 +72,4 @@ Note that download links expire after 14 days. Newest builds are always located 
 | 11-10-2017 10:13:18 | [6b72937](https://github.com/martinrotter/rssguard/commit/6b72937) | [transfer.sh]() | false |  
 | 11-13-2017 19:13:55 | [1d96e49](https://github.com/martinrotter/rssguard/commit/1d96e49) | [transfer.sh]() | true |  
 | 11-13-2017 19:14:05 | [1d96e49](https://github.com/martinrotter/rssguard/commit/1d96e49) | [transfer.sh]() | false |  
+| 11-14-2017 06:07:29 | [911f395](https://github.com/martinrotter/rssguard/commit/911f395) | [transfer.sh]() | true |  

@@ -3,9 +3,9 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
-| Windows | 11-14-2017 12:19:10 UTC | [fd3d1c2](https://github.com/martinrotter/rssguard/commit/fd3d1c2) | [transfer.sh (exe)](https://transfer.sh/HalYQ/rssguard-3.5.5-fd3d1c2-win64.exe) | true |  
+| Windows | 11-16-2017 07:54:36 UTC | [24ac844](https://github.com/martinrotter/rssguard/commit/24ac844) | [transfer.sh (exe)](https://transfer.sh/15sqgF/rssguard-3.5.5-24ac844-win64.exe) | true |  
 | Windows | 11-16-2017 07:40:08 UTC | [24ac844](https://github.com/martinrotter/rssguard/commit/24ac844) | [transfer.sh (exe)](https://transfer.sh/x3gZI/rssguard-3.5.5-24ac844-nowebengine-win64.exe) | false |  
-| Windows | 11-14-2017 12:19:10 UTC | [fd3d1c2](https://github.com/martinrotter/rssguard/commit/fd3d1c2) | [transfer.sh (7z)](https://transfer.sh/56urC/rssguard-3.5.5-fd3d1c2-win64.7z) | true |  
+| Windows | 11-16-2017 07:54:36 UTC | [24ac844](https://github.com/martinrotter/rssguard/commit/24ac844) | [transfer.sh (7z)](https://transfer.sh/gGoZI/rssguard-3.5.5-24ac844-win64.7z) | true |  
 | Windows | 11-16-2017 07:40:08 UTC | [24ac844](https://github.com/martinrotter/rssguard/commit/24ac844) | [transfer.sh (7z)](https://transfer.sh/9QWBU/rssguard-3.5.5-24ac844-nowebengine-win64.7z) | false |  
 | Linux | 11-16-2017 07:35:49 | [24ac844](https://github.com/martinrotter/rssguard/commit/24ac844) | [transfer.sh](https://transfer.sh/BpURk/rssguard-24ac844-linux64.AppImage) | true |  
 | Linux | 11-16-2017 07:33:28 | [24ac844](https://github.com/martinrotter/rssguard/commit/24ac844) | [transfer.sh](https://transfer.sh/z65kJ/rssguard-24ac844-nowebengine-linux64.AppImage) | false |  

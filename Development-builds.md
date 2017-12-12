@@ -8,6 +8,6 @@ Note that download links expire after 14 days.
 | Windows | 12-06-2017 20:01:13 UTC | [5d5564b](https://github.com/martinrotter/rssguard/commit/5d5564b) | [transfer.sh (7z)](Could not save metadata) | true |  
 | Windows | 12-06-2017 19:44:07 UTC | [5d5564b](https://github.com/martinrotter/rssguard/commit/5d5564b) | [transfer.sh (7z)](https://transfer.sh/qOf90/rssguard-3.5.6-5d5564b-nowebengine-win64.7z) | false |  
 | Linux | 12-06-2017 19:42:35 | [5d5564b](https://github.com/martinrotter/rssguard/commit/5d5564b) | [transfer.sh](https://transfer.sh/E9oog/rssguard-5d5564b-linux64.AppImage) | true |  
-| Linux | 12-06-2017 19:41:42 | [5d5564b](https://github.com/martinrotter/rssguard/commit/5d5564b) | [transfer.sh](https://transfer.sh/UbAH6/rssguard-5d5564b-nowebengine-linux64.AppImage) | false |  
+| Linux | 12-12-2017 12:53:30 | [3aa3ae1](https://github.com/martinrotter/rssguard/commit/3aa3ae1) | [transfer.sh](https://transfer.sh/H7pY/rssguard-3aa3ae1-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 12-06-2017 20:22:50 | [5d5564b](https://github.com/martinrotter/rssguard/commit/5d5564b) | [transfer.sh](Could not save file) | true |  
 | Mac OS | 12-06-2017 20:17:05 | [5d5564b](https://github.com/martinrotter/rssguard/commit/5d5564b) | [transfer.sh](https://transfer.sh/VxKxJ/rssguard-5d5564b-nowebengine-mac64.dmg) | false |  

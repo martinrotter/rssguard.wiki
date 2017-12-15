@@ -4,9 +4,9 @@ Note that download links expire after 14 days.
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
 | Windows | 12-15-2017 07:13:13 UTC | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh (exe)](https://transfer.sh/bpSbL/rssguard-3.5.6-a5340cc-win64.exe) | true |  
-| Windows | 12-15-2017 06:59:55 UTC | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh (exe)](https://transfer.sh/10aPZu/rssguard-3.5.6-a5340cc-nowebengine-win64.exe) | false |  
+| Windows | 12-15-2017 07:52:15 UTC | [4175dc2](https://github.com/martinrotter/rssguard/commit/4175dc2) | [transfer.sh (exe)](https://transfer.sh/2e3zX/rssguard-3.5.6-4175dc2-nowebengine-win64.exe) | false |  
 | Windows | 12-15-2017 07:13:13 UTC | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh (7z)](https://transfer.sh/W8rZF/rssguard-3.5.6-a5340cc-win64.7z) | true |  
-| Windows | 12-15-2017 06:59:55 UTC | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh (7z)](https://transfer.sh/mXtlq/rssguard-3.5.6-a5340cc-nowebengine-win64.7z) | false |  
+| Windows | 12-15-2017 07:52:15 UTC | [4175dc2](https://github.com/martinrotter/rssguard/commit/4175dc2) | [transfer.sh (7z)](https://transfer.sh/mfTaH/rssguard-3.5.6-4175dc2-nowebengine-win64.7z) | false |  
 | Linux | 12-15-2017 07:03:43 | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh](https://transfer.sh/MkQmX/rssguard-a5340cc-linux64.AppImage) | true |  
 | Linux | 12-15-2017 07:04:05 | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh](https://transfer.sh/E0gMm/rssguard-a5340cc-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 12-15-2017 07:09:26 | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh](https://transfer.sh/DCvNd/rssguard-a5340cc-mac64.dmg) | true |  

@@ -9,5 +9,5 @@ Note that download links expire after 14 days.
 | Windows | 12-15-2017 06:59:55 UTC | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh (7z)](https://transfer.sh/mXtlq/rssguard-3.5.6-a5340cc-nowebengine-win64.7z) | false |  
 | Linux | 12-15-2017 07:03:43 | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh](https://transfer.sh/MkQmX/rssguard-a5340cc-linux64.AppImage) | true |  
 | Linux | 12-15-2017 07:04:05 | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh](https://transfer.sh/E0gMm/rssguard-a5340cc-nowebengine-linux64.AppImage) | false |  
-| Mac OS | 12-15-2017 05:55:28 | [a65bec0](https://github.com/martinrotter/rssguard/commit/a65bec0) | [transfer.sh](https://transfer.sh/xM4tF/rssguard-a65bec0-mac64.dmg) | true |  
+| Mac OS | 12-15-2017 07:09:26 | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh](https://transfer.sh/DCvNd/rssguard-a5340cc-mac64.dmg) | true |  
 | Mac OS | 12-15-2017 07:07:43 | [a5340cc](https://github.com/martinrotter/rssguard/commit/a5340cc) | [transfer.sh](https://transfer.sh/aTaCo/rssguard-a5340cc-nowebengine-mac64.dmg) | false |  

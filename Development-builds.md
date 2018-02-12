@@ -9,5 +9,5 @@ Note that download links expire after 14 days.
 | Windows | 01-03-2018 07:01:30 UTC | [da63a1f](https://github.com/martinrotter/rssguard/commit/da63a1f) | [transfer.sh (7z)](https://transfer.sh/kqicO/rssguard-3.5.6-da63a1f-nowebengine-win64.7z) | false |  
 | Linux | 01-04-2018 05:52:22 | [adddf12](https://github.com/martinrotter/rssguard/commit/adddf12) | [transfer.sh](https://transfer.sh/dBbq1/rssguard-adddf12-linux64.AppImage) | true |  
 | Linux | 01-04-2018 05:52:40 | [adddf12](https://github.com/martinrotter/rssguard/commit/adddf12) | [transfer.sh](https://transfer.sh/Oovbq/rssguard-adddf12-nowebengine-linux64.AppImage) | false |  
-| Mac OS | 01-04-2018 06:14:59 | [adddf12](https://github.com/martinrotter/rssguard/commit/adddf12) | [transfer.sh](https://transfer.sh/GMZ2r/rssguard-adddf12-mac64.dmg) | true |  
+| Mac OS | 02-12-2018 08:30:47 | [3ec60aa](https://github.com/martinrotter/rssguard/commit/3ec60aa) | [transfer.sh]() | true |  
 | Mac OS | 01-04-2018 06:01:29 | [adddf12](https://github.com/martinrotter/rssguard/commit/adddf12) | [transfer.sh](https://transfer.sh/11aiIR/rssguard-adddf12-nowebengine-mac64.dmg) | false |  

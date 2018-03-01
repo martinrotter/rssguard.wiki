@@ -2,4 +2,5 @@ Unofficial download locations are not maintained by RSS Guard authors, they are 
 
 
 Linux:
-* [GetDeb/Ubuntu](http://www.getdeb.net/app/RSS%20Guard).
+* [GetDeb/Ubuntu](http://www.getdeb.net/app/RSS%20Guard),
+* [Sparky repository/Debian](https://sparkylinux.org/repo).

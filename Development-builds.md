@@ -8,6 +8,6 @@ Note that download links expire after 14 days.
 | Windows | 02-26-2018 09:46:08 UTC | [50af26f](https://github.com/martinrotter/rssguard/commit/50af26f) | [transfer.sh (7z)](https://transfer.sh/SQjrZ/rssguard-3.5.6-50af26f-win64.7z) | true |  
 | Windows | 04-03-2018 09:27:52 UTC | [6baafd0](https://github.com/martinrotter/rssguard/commit/6baafd0) | [transfer.sh (7z)](https://transfer.sh/PG8JF/rssguard-3.5.6-6baafd0-nowebengine-win64.7z) | false |  
 | Linux | 04-03-2018 09:30:49 | [6baafd0](https://github.com/martinrotter/rssguard/commit/6baafd0) | [transfer.sh](https://transfer.sh/wRsAz/rssguard-6baafd0-linux64.AppImage) | true |  
-| Linux | 04-03-2018 09:28:03 | [6baafd0](https://github.com/martinrotter/rssguard/commit/6baafd0) | [transfer.sh](https://transfer.sh/7w7g2/rssguard-6baafd0-nowebengine-linux64.AppImage) | false |  
+| Linux | 04-03-2018 09:32:07 | [7a368e5](https://github.com/martinrotter/rssguard/commit/7a368e5) | [transfer.sh](https://transfer.sh/Ju1tV/rssguard-7a368e5-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 02-26-2018 09:35:37 | [50af26f](https://github.com/martinrotter/rssguard/commit/50af26f) | [transfer.sh](https://transfer.sh/tbdFr/rssguard-50af26f-mac64.dmg) | true |  
 | Mac OS | 04-03-2018 09:31:41 | [6baafd0](https://github.com/martinrotter/rssguard/commit/6baafd0) | [transfer.sh](https://transfer.sh/fs9k1/rssguard-6baafd0-nowebengine-mac64.dmg) | false |  

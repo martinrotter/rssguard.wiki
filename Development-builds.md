@@ -3,9 +3,9 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
-| Windows | 04-03-2018 09:53:40 UTC | [7a368e5](https://github.com/martinrotter/rssguard/commit/7a368e5) | [transfer.sh (exe)](https://transfer.sh/WTIxu/rssguard-3.5.7-7a368e5-win64.exe) | true |  
+| Windows | 04-16-2018 06:01:51 UTC | [fe9d149](https://github.com/martinrotter/rssguard/commit/fe9d149) | [transfer.sh (exe)](https://transfer.sh/jxpqm/rssguard-3.5.7-fe9d149-win64.exe) | true |  
 | Windows | 04-16-2018 05:48:14 UTC | [fe9d149](https://github.com/martinrotter/rssguard/commit/fe9d149) | [transfer.sh (exe)](https://transfer.sh/bpQp8/rssguard-3.5.7-fe9d149-nowebengine-win64.exe) | false |  
-| Windows | 04-03-2018 09:53:40 UTC | [7a368e5](https://github.com/martinrotter/rssguard/commit/7a368e5) | [transfer.sh (7z)](https://transfer.sh/rZgLS/rssguard-3.5.7-7a368e5-win64.7z) | true |  
+| Windows | 04-16-2018 06:01:51 UTC | [fe9d149](https://github.com/martinrotter/rssguard/commit/fe9d149) | [transfer.sh (7z)](https://transfer.sh/FiUz9/rssguard-3.5.7-fe9d149-win64.7z) | true |  
 | Windows | 04-16-2018 05:48:14 UTC | [fe9d149](https://github.com/martinrotter/rssguard/commit/fe9d149) | [transfer.sh (7z)](https://transfer.sh/nGBw1/rssguard-3.5.7-fe9d149-nowebengine-win64.7z) | false |  
 | Linux | 04-16-2018 05:51:48 | [fe9d149](https://github.com/martinrotter/rssguard/commit/fe9d149) | [transfer.sh](https://transfer.sh/sKuLD/rssguard-fe9d149-linux64.AppImage) | true |  
 | Linux | 04-16-2018 05:50:03 | [fe9d149](https://github.com/martinrotter/rssguard/commit/fe9d149) | [transfer.sh](https://transfer.sh/yQ9Yc/rssguard-fe9d149-nowebengine-linux64.AppImage) | false |  

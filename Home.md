@@ -7,9 +7,7 @@ Contacts
 
 Donate
 ------
-You can [support RSS Guard with tiny amounts of money via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XMWPLPK893VH4) or [Liberapay](https://liberapay.com/martinrotter).
-
-[![Support RSS Guard now.](http://manlybeachrunningclub.com/wp-content/uploads/2015/01/paypal-donate-button115.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XMWPLPK893VH4)
+You can [support RSS Guard with tiny amounts of money](https://martinrotter.github.io/donate/).
 
 People who donated:
 

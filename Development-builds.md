@@ -10,4 +10,4 @@ Note that download links expire after 14 days.
 | Linux | 05-28-2018 18:27:04 | [b921712](https://github.com/martinrotter/rssguard/commit/b921712) | [transfer.sh](Could not save file) | true |  
 | Linux | 05-28-2018 18:25:01 | [b921712](https://github.com/martinrotter/rssguard/commit/b921712) | [transfer.sh](https://transfer.sh/JnFAA/rssguard-b921712-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 05-28-2018 05:22:32 | [dabbe14](https://github.com/martinrotter/rssguard/commit/dabbe14) | [transfer.sh](https://transfer.sh/P9QKs/rssguard-dabbe14-mac64.dmg) | true |  
-| Mac OS | 05-28-2018 05:19:30 | [dabbe14](https://github.com/martinrotter/rssguard/commit/dabbe14) | [transfer.sh](https://transfer.sh/blmFl/rssguard-dabbe14-nowebengine-mac64.dmg) | false |  
+| Mac OS | 05-28-2018 18:27:56 | [b921712](https://github.com/martinrotter/rssguard/commit/b921712) | [transfer.sh](https://transfer.sh/vEhRV/rssguard-b921712-nowebengine-mac64.dmg) | false |  

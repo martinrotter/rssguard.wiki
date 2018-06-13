@@ -2,7 +2,7 @@ Official downloads are available [here](https://github.com/martinrotter/rssguard
 
 Mac OS X `dmg` archives are sometimes published too, but not regularly. You can always obtain latest [Mac OS X development build](Mac-OS-X-development-builds).
 
-As for Linux, you can use [AppImage builds](https://github.com/martinrotter/rssguard/wiki/Linux-development-builds).
+As for Linux, you can use [AppImage builds](https://github.com/martinrotter/rssguard/wiki/Linux-development-builds) or official openSUSE [package](https://software.opensuse.org/package/rssguard).
 
 [![RSS Guard in Instalki](http://www.instalki.pl/img/buttons/en/download_dark.png)](http://www.instalki.pl/programy/download/Windows/czytniki_RSS/RSS_Guard.html)
 

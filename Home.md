@@ -2,12 +2,11 @@ Welcome to RSS Guard wiki! Please, make yourself comfortable here. Check right s
 
 Contacts
 --------
-* [author's e-mail](mailto:rotter.martinos@gmail.com),
-* [IRC channel at freenode](http://webchat.freenode.net/?channels=#rssguard) (My nick is #skunkos, I am not available on IRC all day long.).
+* [author's e-mail](mailto:rotter.martinos@gmail.com).
 
 Donate
 ------
-You can [support RSS Guard with tiny amounts of money](https://martinrotter.github.io/donate/).
+You can [support RSS Guard with tiny amounts of money](https://martinrotter.github.io/donate).
 
 People who donated:
 

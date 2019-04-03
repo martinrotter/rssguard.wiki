@@ -7,7 +7,7 @@ Note that download links expire after 14 days.
 | Windows | 04-03-2019 04:46:22 UTC | [08a1071](https://github.com/martinrotter/rssguard/commit/08a1071) | [transfer.sh (exe)](https://transfer.sh/jHRYH/rssguard-3.5.7-08a1071-nowebengine-win64.exe) | false |  
 | Windows | 08-22-2018 08:45:13 UTC | [4dd04d6](https://github.com/martinrotter/rssguard/commit/4dd04d6) | [transfer.sh (7z)](https://transfer.sh/SRttI/rssguard-3.5.7-4dd04d6-win64.7z) | true |  
 | Windows | 04-03-2019 04:46:22 UTC | [08a1071](https://github.com/martinrotter/rssguard/commit/08a1071) | [transfer.sh (7z)](https://transfer.sh/115YVN/rssguard-3.5.7-08a1071-nowebengine-win64.7z) | false |  
-| Linux | 04-03-2019 04:49:41 | [08a1071](https://github.com/martinrotter/rssguard/commit/08a1071) | [transfer.sh](https://transfer.sh/f08Ru/rssguard-08a1071-linux64.AppImage) | true |  
+| Linux | 04-03-2019 04:57:45 | [467c9dc](https://github.com/martinrotter/rssguard/commit/467c9dc) | [transfer.sh](https://transfer.sh/fbVmq/rssguard-467c9dc-linux64.AppImage) | true |  
 | Linux | 04-03-2019 04:51:19 | [467c9dc](https://github.com/martinrotter/rssguard/commit/467c9dc) | [transfer.sh](https://transfer.sh/W9ZW3/rssguard-467c9dc-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 08-22-2018 08:38:42 | [4dd04d6](https://github.com/martinrotter/rssguard/commit/4dd04d6) | [transfer.sh](https://transfer.sh/1QEQL/rssguard-4dd04d6-mac64.dmg) | true |  
 | Mac OS | 08-22-2018 08:37:24 | [4dd04d6](https://github.com/martinrotter/rssguard/commit/4dd04d6) | [transfer.sh](https://transfer.sh/lxHuK/rssguard-4dd04d6-nowebengine-mac64.dmg) | false |  

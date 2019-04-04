@@ -7,7 +7,7 @@ Note that download links expire after 14 days.
 | Windows | 04-04-2019 07:16:32 UTC | [30a10e9](https://github.com/martinrotter/rssguard/commit/30a10e9) | [transfer.sh (exe)](Could not save metadata) | false |  
 | Windows | 04-04-2019 07:33:47 UTC | [30a10e9](https://github.com/martinrotter/rssguard/commit/30a10e9) | [transfer.sh (7z)]() | true |  
 | Windows | 04-04-2019 07:16:32 UTC | [30a10e9](https://github.com/martinrotter/rssguard/commit/30a10e9) | [transfer.sh (7z)]() | false |  
-| Linux | 04-04-2019 07:21:04 | [30a10e9](https://github.com/martinrotter/rssguard/commit/30a10e9) | [transfer.sh](Could not save file) | true |  
+| Linux | 04-04-2019 07:45:08 | [c28dc5a](https://github.com/martinrotter/rssguard/commit/c28dc5a) | [transfer.sh](Could not save metadata) | true |  
 | Linux | 04-04-2019 06:16:44 | [33054b4](https://github.com/martinrotter/rssguard/commit/33054b4) | [transfer.sh](https://transfer.sh/8fJvk/rssguard-33054b4-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 04-04-2019 07:21:17 | [30a10e9](https://github.com/martinrotter/rssguard/commit/30a10e9) | [transfer.sh]() | true |  
 | Mac OS | 04-04-2019 07:19:53 | [30a10e9](https://github.com/martinrotter/rssguard/commit/30a10e9) | [transfer.sh]() | false |  

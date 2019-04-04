@@ -4,9 +4,9 @@ Note that download links expire after 14 days.
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
 | Windows | 04-03-2019 12:18:29 UTC | [499ef9b](https://github.com/martinrotter/rssguard/commit/499ef9b) | [transfer.sh (exe)](https://transfer.sh/HfN4D/rssguard-3.5.7-499ef9b-win64.exe) | true |  
-| Windows | 04-03-2019 11:57:35 UTC | [499ef9b](https://github.com/martinrotter/rssguard/commit/499ef9b) | [transfer.sh (exe)]() | false |  
+| Windows | 04-04-2019 06:13:36 UTC | [33054b4](https://github.com/martinrotter/rssguard/commit/33054b4) | [transfer.sh (exe)](https://transfer.sh/MBhah/rssguard-3.5.7-33054b4-nowebengine-win64.exe) | false |  
 | Windows | 04-03-2019 12:18:29 UTC | [499ef9b](https://github.com/martinrotter/rssguard/commit/499ef9b) | [transfer.sh (7z)](https://transfer.sh/ePjzd/rssguard-3.5.7-499ef9b-win64.7z) | true |  
-| Windows | 04-03-2019 11:57:35 UTC | [499ef9b](https://github.com/martinrotter/rssguard/commit/499ef9b) | [transfer.sh (7z)]() | false |  
+| Windows | 04-04-2019 06:13:36 UTC | [33054b4](https://github.com/martinrotter/rssguard/commit/33054b4) | [transfer.sh (7z)](https://transfer.sh/10LUJS/rssguard-3.5.7-33054b4-nowebengine-win64.7z) | false |  
 | Linux | 04-03-2019 11:52:09 | [499ef9b](https://github.com/martinrotter/rssguard/commit/499ef9b) | [transfer.sh](Could not save metadata) | true |  
 | Linux | 04-03-2019 11:13:30 | [478b03a](https://github.com/martinrotter/rssguard/commit/478b03a) | [transfer.sh](Could not save metadata) | false |  
 | Mac OS | 04-03-2019 12:04:26 | [499ef9b](https://github.com/martinrotter/rssguard/commit/499ef9b) | [transfer.sh](https://transfer.sh/BrJeB/rssguard-499ef9b-mac64.dmg) | true |  

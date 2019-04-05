@@ -1,5 +1,5 @@
 ## Information
-* [Basic info](Home)
+* [Basic information](Home)
 * [Features](Features)
 * [Generating debug log file](Generating-debug-log-file)
 * [How to compile RSS Guard](How-to-compile-RSS-Guard)

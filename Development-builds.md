@@ -4,9 +4,9 @@ Note that download links expire after 14 days.
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
 | Windows | 04-09-2019 07:17:04 UTC | [eeb1239](https://github.com/martinrotter/rssguard/commit/eeb1239) | [transfer.sh (exe)](https://transfer.sh/haUzh/rssguard-3.5.7-eeb1239-win64.exe) | true |  
-| Windows | 04-09-2019 07:00:48 UTC | [eeb1239](https://github.com/martinrotter/rssguard/commit/eeb1239) | [transfer.sh (exe)](https://transfer.sh/uqpEM/rssguard-3.5.7-eeb1239-nowebengine-win64.exe) | false |  
+| Windows | 04-09-2019 10:21:14 UTC | [311eabd](https://github.com/martinrotter/rssguard/commit/311eabd) | [transfer.sh (exe)](https://transfer.sh/pZuZD/rssguard-3.5.7-311eabd-nowebengine-win64.exe) | false |  
 | Windows | 04-09-2019 07:17:04 UTC | [eeb1239](https://github.com/martinrotter/rssguard/commit/eeb1239) | [transfer.sh (7z)](https://transfer.sh/2n6G7/rssguard-3.5.7-eeb1239-win64.7z) | true |  
-| Windows | 04-09-2019 07:00:48 UTC | [eeb1239](https://github.com/martinrotter/rssguard/commit/eeb1239) | [transfer.sh (7z)](https://transfer.sh/918g5/rssguard-3.5.7-eeb1239-nowebengine-win64.7z) | false |  
+| Windows | 04-09-2019 10:21:14 UTC | [311eabd](https://github.com/martinrotter/rssguard/commit/311eabd) | [transfer.sh (7z)](https://transfer.sh/hNcLp/rssguard-3.5.7-311eabd-nowebengine-win64.7z) | false |  
 | Linux | 04-09-2019 07:06:16 | [eeb1239](https://github.com/martinrotter/rssguard/commit/eeb1239) | [transfer.sh](https://transfer.sh/IR6nN/rssguard-eeb1239-linux64.AppImage) | true |  
 | Linux | 04-09-2019 07:02:35 | [eeb1239](https://github.com/martinrotter/rssguard/commit/eeb1239) | [transfer.sh](https://transfer.sh/Ou3Su/rssguard-eeb1239-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 04-09-2019 07:06:31 | [eeb1239](https://github.com/martinrotter/rssguard/commit/eeb1239) | [transfer.sh](https://transfer.sh/lpor7/rssguard-eeb1239-mac64.dmg) | true |  

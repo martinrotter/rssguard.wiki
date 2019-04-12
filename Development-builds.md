@@ -3,9 +3,9 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
-| Windows | 04-10-2019 09:19:31 UTC | [54ce2d6](https://github.com/martinrotter/rssguard/commit/54ce2d6) | [transfer.sh (exe)]() | true |  
+| Windows | 04-12-2019 06:28:12 UTC | [f21f366](https://github.com/martinrotter/rssguard/commit/f21f366) | [transfer.sh (exe)](Could not save metadata) | true |  
 | Windows | 04-10-2019 09:03:14 UTC | [54ce2d6](https://github.com/martinrotter/rssguard/commit/54ce2d6) | [transfer.sh (exe)](Could not save metadata) | false |  
-| Windows | 04-10-2019 09:19:31 UTC | [54ce2d6](https://github.com/martinrotter/rssguard/commit/54ce2d6) | [transfer.sh (7z)]() | true |  
+| Windows | 04-12-2019 06:28:12 UTC | [f21f366](https://github.com/martinrotter/rssguard/commit/f21f366) | [transfer.sh (7z)](Could not save metadata) | true |  
 | Windows | 04-10-2019 09:03:14 UTC | [54ce2d6](https://github.com/martinrotter/rssguard/commit/54ce2d6) | [transfer.sh (7z)](Could not save metadata) | false |  
 | Linux | 04-10-2019 09:10:20 | [54ce2d6](https://github.com/martinrotter/rssguard/commit/54ce2d6) | [transfer.sh](Could not save metadata) | true |  
 | Linux | 04-10-2019 09:09:22 | [54ce2d6](https://github.com/martinrotter/rssguard/commit/54ce2d6) | [transfer.sh](Could not save metadata) | false |  

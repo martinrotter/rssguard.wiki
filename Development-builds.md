@@ -10,4 +10,4 @@ Note that download links expire after 14 days.
 | Linux | 05-06-2019 08:04:47 | [c28dc5a](https://github.com/martinrotter/rssguard/commit/c28dc5a) | [transfer.sh](Could not save metadata) | true |  
 | Linux | 04-10-2019 09:09:22 | [54ce2d6](https://github.com/martinrotter/rssguard/commit/54ce2d6) | [transfer.sh](Could not save metadata) | false |  
 | Mac OS | 05-06-2019 08:08:30 | [c28dc5a](https://github.com/martinrotter/rssguard/commit/c28dc5a) | [transfer.sh]() | true |  
-| Mac OS | 05-06-2019 08:06:43 | [c28dc5a](https://github.com/martinrotter/rssguard/commit/c28dc5a) | [transfer.sh]() | false |  
+| Mac OS | 05-06-2019 08:29:28 | [f21f366](https://github.com/martinrotter/rssguard/commit/f21f366) | [transfer.sh]() | false |  

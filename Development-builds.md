@@ -4,9 +4,9 @@ Note that download links expire after 14 days.
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
 | Windows | 06-27-2019 06:43:29 UTC | [e423c72](https://github.com/martinrotter/rssguard/commit/e423c72) | [transfer.sh (exe)](https://transfer.sh/GTszI/rssguard-3.6.0-e423c72-win64.exe) | true |  
-| Windows | 06-27-2019 06:27:35 UTC | [e423c72](https://github.com/martinrotter/rssguard/commit/e423c72) | [transfer.sh (exe)](https://transfer.sh/xg5VX/rssguard-3.6.0-e423c72-nowebengine-win64.exe) | false |  
+| Windows | 06-27-2019 07:04:28 UTC | [688198d](https://github.com/martinrotter/rssguard/commit/688198d) | [transfer.sh (exe)](https://transfer.sh/XHzCk/rssguard-3.6.0-688198d-nowebengine-win64.exe) | false |  
 | Windows | 06-27-2019 06:43:29 UTC | [e423c72](https://github.com/martinrotter/rssguard/commit/e423c72) | [transfer.sh (7z)](https://transfer.sh/I2jaf/rssguard-3.6.0-e423c72-win64.7z) | true |  
-| Windows | 06-27-2019 06:27:35 UTC | [e423c72](https://github.com/martinrotter/rssguard/commit/e423c72) | [transfer.sh (7z)](https://transfer.sh/3VAWr/rssguard-3.6.0-e423c72-nowebengine-win64.7z) | false |  
+| Windows | 06-27-2019 07:04:28 UTC | [688198d](https://github.com/martinrotter/rssguard/commit/688198d) | [transfer.sh (7z)](https://transfer.sh/gmNmg/rssguard-3.6.0-688198d-nowebengine-win64.7z) | false |  
 | Linux | 06-07-2019 09:49:58 | [e1ccd3e](https://github.com/martinrotter/rssguard/commit/e1ccd3e) | [transfer.sh](https://transfer.sh/13GdmY/rssguard-e1ccd3e-linux64.AppImage) | true |  
 | Linux | 06-07-2019 09:47:20 | [e1ccd3e](https://github.com/martinrotter/rssguard/commit/e1ccd3e) | [transfer.sh](https://transfer.sh/SZc2D/rssguard-e1ccd3e-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 06-27-2019 06:33:55 | [e423c72](https://github.com/martinrotter/rssguard/commit/e423c72) | [transfer.sh]() | true |  

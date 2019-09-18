@@ -3,9 +3,9 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
-| Windows | 09-14-2019 15:31:09 UTC | [d2223c8](https://github.com/martinrotter/rssguard/commit/d2223c8) | [transfer.sh (exe)]() | true |  
+| Windows | 09-18-2019 05:41:34 UTC | [08848c7](https://github.com/martinrotter/rssguard/commit/08848c7) | [transfer.sh (exe)](https://transfer.sh/mPQxt/rssguard-3.6.0-08848c7-win64.exe) | true |  
 | Windows | 09-18-2019 05:14:59 UTC | [34cb64e](https://github.com/martinrotter/rssguard/commit/34cb64e) | [transfer.sh (exe)](https://transfer.sh/x1CRy/rssguard-3.6.0-34cb64e-nowebengine-win64.exe) | false |  
-| Windows | 09-14-2019 15:31:09 UTC | [d2223c8](https://github.com/martinrotter/rssguard/commit/d2223c8) | [transfer.sh (7z)]() | true |  
+| Windows | 09-18-2019 05:41:34 UTC | [08848c7](https://github.com/martinrotter/rssguard/commit/08848c7) | [transfer.sh (7z)](https://transfer.sh/MysFQ/rssguard-3.6.0-08848c7-win64.7z) | true |  
 | Windows | 09-18-2019 05:14:59 UTC | [34cb64e](https://github.com/martinrotter/rssguard/commit/34cb64e) | [transfer.sh (7z)](https://transfer.sh/10mVnh/rssguard-3.6.0-34cb64e-nowebengine-win64.7z) | false |  
 | Linux | 09-18-2019 05:27:58 | [08848c7](https://github.com/martinrotter/rssguard/commit/08848c7) | [transfer.sh](https://transfer.sh/fNoCA/rssguard-08848c7-linux64.AppImage) | true |  
 | Linux | 09-18-2019 05:18:12 | [08848c7](https://github.com/martinrotter/rssguard/commit/08848c7) | [transfer.sh](https://transfer.sh/nTzKg/rssguard-08848c7-nowebengine-linux64.AppImage) | false |  

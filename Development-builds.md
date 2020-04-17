@@ -10,4 +10,4 @@ Note that download links expire after 14 days.
 | Linux | 04-17-2020 06:25:02 | [92ed711](https://github.com/martinrotter/rssguard/commit/92ed711) | [transfer.sh](https://transfer.sh/Vn3S3/rssguard-92ed711-linux64.AppImage) | true |  
 | Linux | 04-17-2020 06:23:38 | [92ed711](https://github.com/martinrotter/rssguard/commit/92ed711) | [transfer.sh](https://transfer.sh/EIGIa/rssguard-92ed711-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 10-10-2019 06:33:50 | [974e324](https://github.com/martinrotter/rssguard/commit/974e324) | [transfer.sh]() | true |  
-| Mac OS | 04-15-2020 05:14:38 | [974e324](https://github.com/martinrotter/rssguard/commit/974e324) | [transfer.sh]() | false |  
+| Mac OS | 04-17-2020 06:26:57 | [92ed711](https://github.com/martinrotter/rssguard/commit/92ed711) | [transfer.sh]() | false |  

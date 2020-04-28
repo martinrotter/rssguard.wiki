@@ -3,9 +3,9 @@ Note that download links expire after 14 days.
 ***
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
-| Windows | 04-28-2020 11:02:47 UTC | [3313540](https://github.com/martinrotter/rssguard/commit/3313540) | [transfer.sh (exe)]() | true |  
+| Windows | 04-28-2020 11:03:38 UTC | [3313540](https://github.com/martinrotter/rssguard/commit/3313540) | [transfer.sh (exe)]() | true |  
 | Windows | 04-28-2020 09:45:01 UTC | [fdcc81a](https://github.com/martinrotter/rssguard/commit/fdcc81a) | [transfer.sh (exe)](https://transfer.sh/YG7Cq/rssguard-3.6.0-fdcc81a-nowebengine-win64.exe) | false |  
-| Windows | 04-28-2020 11:02:47 UTC | [3313540](https://github.com/martinrotter/rssguard/commit/3313540) | [transfer.sh (7z)]() | true |  
+| Windows | 04-28-2020 11:03:38 UTC | [3313540](https://github.com/martinrotter/rssguard/commit/3313540) | [transfer.sh (7z)]() | true |  
 | Windows | 04-28-2020 09:45:01 UTC | [fdcc81a](https://github.com/martinrotter/rssguard/commit/fdcc81a) | [transfer.sh (7z)](https://transfer.sh/C3Go6/rssguard-3.6.0-fdcc81a-nowebengine-win64.7z) | false |  
 | Linux | 04-28-2020 11:01:10 | [99fe1e1](https://github.com/martinrotter/rssguard/commit/99fe1e1) | [transfer.sh](https://transfer.sh/TCkLU/rssguard-99fe1e1-linux64.AppImage) | true |  
 | Linux | 04-28-2020 11:03:21 | [36376a7](https://github.com/martinrotter/rssguard/commit/36376a7) | [transfer.sh](https://transfer.sh/zmD7I/rssguard-36376a7-nowebengine-linux64.AppImage) | false |  

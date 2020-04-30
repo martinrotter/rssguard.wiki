@@ -4,9 +4,9 @@ Note that download links expire after 14 days.
 | OS | Date | Commit | Link | WebEngine |
 |:-------------:|:-------------:|:-----:|:-----:|:-----:|
 | Windows | 04-30-2020 13:26:04 UTC | [6e2b19f](https://github.com/martinrotter/rssguard/commit/6e2b19f) | [transfer.sh (exe)]() | true |  
-| Windows | 04-30-2020 09:46:40 UTC | [9368a46](https://github.com/martinrotter/rssguard/commit/9368a46) | [transfer.sh (exe)]() | false |  
+| Windows | 04-30-2020 17:51:52 UTC | [6e2b19f](https://github.com/martinrotter/rssguard/commit/6e2b19f) | [transfer.sh (exe)]() | false |  
 | Windows | 04-30-2020 13:26:04 UTC | [6e2b19f](https://github.com/martinrotter/rssguard/commit/6e2b19f) | [transfer.sh (7z)]() | true |  
-| Windows | 04-30-2020 09:46:40 UTC | [9368a46](https://github.com/martinrotter/rssguard/commit/9368a46) | [transfer.sh (7z)]() | false |  
+| Windows | 04-30-2020 17:51:52 UTC | [6e2b19f](https://github.com/martinrotter/rssguard/commit/6e2b19f) | [transfer.sh (7z)]() | false |  
 | Linux | 04-29-2020 12:59:50 | [37109a4](https://github.com/martinrotter/rssguard/commit/37109a4) | [transfer.sh](https://transfer.sh/BYPo2/rssguard-37109a4-linux64.AppImage) | true |  
 | Linux | 04-29-2020 12:53:35 | [37109a4](https://github.com/martinrotter/rssguard/commit/37109a4) | [transfer.sh](https://transfer.sh/OdaYq/rssguard-37109a4-nowebengine-linux64.AppImage) | false |  
 | Mac OS | 04-30-2020 10:25:16 | [81eeff0](https://github.com/martinrotter/rssguard/commit/81eeff0) | [transfer.sh]() | true |  

@@ -9,5 +9,5 @@ Note that download links expire after 14 days.
 | Windows | 04-30-2020 09:46:40 UTC | [9368a46](https://github.com/martinrotter/rssguard/commit/9368a46) | [transfer.sh (7z)]() | false |  
 | Linux | 04-29-2020 12:59:50 | [37109a4](https://github.com/martinrotter/rssguard/commit/37109a4) | [transfer.sh](https://transfer.sh/BYPo2/rssguard-37109a4-linux64.AppImage) | true |  
 | Linux | 04-29-2020 12:53:35 | [37109a4](https://github.com/martinrotter/rssguard/commit/37109a4) | [transfer.sh](https://transfer.sh/OdaYq/rssguard-37109a4-nowebengine-linux64.AppImage) | false |  
-| Mac OS | 04-30-2020 09:44:46 | [79ca3c1](https://github.com/martinrotter/rssguard/commit/79ca3c1) | [transfer.sh]() | true |  
+| Mac OS | 04-30-2020 09:59:15 | [9368a46](https://github.com/martinrotter/rssguard/commit/9368a46) | [transfer.sh]() | true |  
 | Mac OS | 04-30-2020 09:55:54 | [9368a46](https://github.com/martinrotter/rssguard/commit/9368a46) | [transfer.sh]() | false |  

@@ -6,22 +6,7 @@ Contacts
 
 Donate
 ------
-You can [support RSS Guard with tiny amounts of money](https://martinrotter.github.io/donate).
-
-People who donated:
-
-* Zdenek S.,
-* Eloi Garibaldi B.
-* Jacob S.,
-* Michael S.,
-* Johannes F.
-
-I say "thank you" for all your support, donators.
-
-Feeds & Videos
------
-* [video channel at YouTube](http://www.youtube.com/playlist?list=PL-75mFFA3wujyMyea6W1qJEV_ulh6433j),
-* [screenshots](https://drive.google.com/folderview?id=0B8XNkQ-jUoBYdVRSNm1kQ3BUMzQ&usp=sharing).
+See **Sponsor** button on the top of this page. **I say "thank you" for all your support, donators.**
 
 Thanks to
 -----

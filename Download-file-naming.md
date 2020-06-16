@@ -11,4 +11,4 @@ The structure of these filenames is quite trivial and easily understandable for 
  * `<platform>` = `win32` (This is the target platform which the application can run on.),
  * `<fileformat>` = `exe` (This is self-explanatory.).
 
-Note that very similar file naming scheme is used for auto-generated builds for Linux and Mac OS.
+Note that same file naming scheme is used for auto-generated builds for Linux and Mac OS.

@@ -23,7 +23,7 @@ Passed message also offers special function `MessageObject.isDuplicateWithAttrib
 For example if you want to check if there is already another message with same author in database, then you call `msg.isDuplicateWithAttribute(4)`. Enumeration even supports "flags" approach, thus you can combine multiple checks via bitwise `OR` operation in single call.
 
 ### Examples
-Accept only messages from "Bob" while also mark them important.
+Accept only messages from "Bob" while also marking them important.
 ```js
 function filterMessage() {
   if (msg.author == "Bob") {

@@ -32,6 +32,7 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
 * feed categorization,
 * drap-n-drop for feed list,
 * automatic checking for updates,
+* able to show unread feeds/messages only,
 * full support of podcasts (both RSS & ATOM),
 * ability to backup/restore database or settings,
 * fully-featured recycle bin,

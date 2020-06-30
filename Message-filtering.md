@@ -44,4 +44,4 @@ function filterMessage() {
 ```
 
 ### Performance
-Note that evaluating of JavaScript is by its nature NOT that fast. It is much slower than native `C++` code, but well-optimized scripts usually take only several miliseconds to finish for each message.
+Note that evaluations of JavaScript is by its nature NOT that fast. It is much slower than native `C++` code, but well-optimized scripts usually take only several miliseconds to finish for each message.

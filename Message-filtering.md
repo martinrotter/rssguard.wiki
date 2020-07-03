@@ -42,6 +42,13 @@ function filterMessage() {
   return 1;
 }
 ```
+### "Message filters" dialog
+The dialog is accessible from menu `Messages -> Message filters` and it is the central place for message filters management within RSS Guard. It allows you to:
+* add or remove message filters,
+* assign filter to whatever feeds (across all accounts) you want,
+* rename filters and write their `JavaScript`-based scripts,
+* reformat source code of script with `clang-format` tool (which is preinstalled on Windows version of RSS Guard),
+* debug your script against sample `MessageObject` instance.
 
 ### Performance
 Note that evaluations of JavaScript expressions are NOT that fast. They are much slower than native `C++` code, but well-optimized scripts usually take only several miliseconds to finish for each message.

@@ -38,7 +38,7 @@ function filterMessage() {
 Replace all dogs with cats!
 ```js
 function filterMessage() {
-  msg.title = msg.title.replace("dogs, "cats");
+  msg.title = msg.title.replace("dogs", "cats");
   return 1;
 }
 ```

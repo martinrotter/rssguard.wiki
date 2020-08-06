@@ -26,10 +26,10 @@ Accept only messages from "Bob" while also marking them important.
 function filterMessage() {
   if (msg.author == "Bob") {
     msg.isImportant = true;
-    return 1
+    return 1; // You can also use MSG_ACCEPT (starting with 3.7.1 version).
   }
   else {
-    return 2;
+    return 2; // You can also use MSG_IGNORE (starting with 3.7.1 version).
   }
 }
 ```

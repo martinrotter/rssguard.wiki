@@ -12,7 +12,7 @@ As you can see, RSS Guard processes all feeds scheduled for message downloading 
 
 ### Writing message filter
 
-Message filter consists of arbitrary JavaScript code which must provide function with prototype `function filterMessage() { }`. This function must be fast and must return integer values which belong to enumeration [`FilteringAction`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L75). For example, your function must return `2` to block the message which is subsequently NOT saved into database.
+Message filter consists of arbitrary JavaScript code which must provide function with prototype `function filterMessage() { }`. This function must be fast and must return integer values which belong to enumeration [`FilteringAction`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L75). For example, your function must return `2` to block the message which is subsequently NOT saved into database. For easier usage (starting from version 3.7.1) RSS Guard offers named variable for this, which are called `MSG_ACCEPT` and `MSG_IGNORE`.
 
 Each message is accessible in your script via global variable named `msg` which is of type [`MessageObject`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L108). All properties are even writable, thus allowing you to change contents of the message before it is written to DB. You can mark message important, parse its description or perhaps change author name!!!
 

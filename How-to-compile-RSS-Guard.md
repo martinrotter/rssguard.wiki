@@ -1,3 +1,1 @@
 You need to compile RSS Guard if binary distribution is not available for your platform. **Follow steps found in top of file [build.pro](https://github.com/martinrotter/rssguard/blob/master/build.pro).**
-
-RSS Guard is compilable only and only with Qt 5.9+. You also need C++ 11/17 compiler. Note that if you clone Git repository and **you wish to make packages for Windows, then you must initialize all submodules** within obtained repository before compilation.

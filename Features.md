@@ -16,6 +16,7 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
     * support for all feed formats (RSS/RDF/ATOM),
     * full support of podcasts (both RSS & ATOM),
     * import/export of feeds to/from OPML 2.0,
+    * possibility of using custom 3rd-party feed synchronization plugins,
     * feed metadata fetching including icons,
     * simple internal Chromium-based web viewer (or alternative version with simpler and much more lightweight internal viewer),
     * scriptable [message filtering](https://github.com/martinrotter/rssguard/wiki/Message-filtering),

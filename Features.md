@@ -44,7 +44,7 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
 * fully adjustable toolbars (changeable buttons and style),
 * ability to check for updates on all platforms + self-updating on Windows,
 * hideable main menu, toolbars and list headers,
-* Feanza-based default icon themes,
+* Feanza-based default icon theme,
 * fully skinnable user interface + ability to create your own skins,
 * newspaper view,
 * support for `feed://` URI scheme,

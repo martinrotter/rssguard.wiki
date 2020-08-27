@@ -11,7 +11,7 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
     * Tiny Tiny RSS (from RSS Guard 3.0.0),
     * Nextcloud News (from RSS Guard 3.1.0),
     * Inoreader (from RSS Guard 3.5.0),
-    * Gmail with e-mail sending (incoming).
+    * Gmail with e-mail sending (from RSS Guard 3.7.1).
 * multiplatformity,
 * support for all feed formats,
 * simple internal Chromium-based web viewer (or alternative version with simpler and much more lightweight internal viewer),

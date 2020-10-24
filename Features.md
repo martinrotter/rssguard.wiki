@@ -13,8 +13,8 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
     * Inoreader (from RSS Guard 3.5.0),
     * Gmail with e-mail sending (from RSS Guard 3.7.1).
 * core:
-    * support for all feed formats (RSS/RDF/ATOM),
-    * full support of podcasts (both RSS & ATOM),
+    * support for all feed formats (RSS/RDF/ATOM/JSON),
+    * full support of podcasts (RSS/ATOM/JSON),
     * import/export of feeds to/from OPML 2.0,
     * possibility of using custom 3rd-party feed synchronization plugins,
     * feed metadata fetching including icons,
@@ -41,16 +41,16 @@ RSS Guard is written in C++. It is pretty fast even with tons of messages loaded
     * can be controlled via keyboard,
     * fully adjustable toolbars (changeable buttons and style),
     * hideable main menu, toolbars and list headers,
-    * Feanza-based default icon theme,
+    * Papirus-based default icon theme,
     * fully skinnable user interface + ability to create your own skins,
     * newspaper view,
     * tabbed interface,
     * ability to hide list of feeds/categories,
     * desktop integration via tray icon,
-    * localizations to some languages,
+    * localisations to some languages,
     * ability to tweak columns in displayed list of messages.
 * misc:
-    * multiplatformity,
+    * multi-platform,
     * simplicity,
     * no crazy dependencies,
     * open-source development model based on GNU GPL license, version 3,

@@ -106,12 +106,13 @@ As you can see, RSS Guard processes all feeds scheduled for message downloading 
 
 ### Writing message filter
 
-Message filter consists of arbitrary JavaScript code which must provide function with prototype `function filterMessage() { }`. This function must be fast and must return integer values which belong to enumeration [`FilteringAction`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L75). For example, your function must return `2` to block the message which is subsequently NOT saved into database. For easier usage (starting from version 3.7.1) RSS Guard offers named variable for this, which are called `MSG_ACCEPT` and `MSG_IGNORE`.
+Message filter consists of arbitrary JavaScript code which must provide function with prototype `function filterMessage() { }`. This function must be fast and must return integer values which belong to enumeration [`FilteringAction`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L83). For example, your function must return `2` to block the message which is subsequently NOT saved into database. For easier usage, RSS Guard 3.7.1+ offers named variables for this, which are called `MSG_ACCEPT` and `MSG_IGNORE`.
 
-Each message is accessible in your script via global variable named `msg` which is of type [`MessageObject`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L108). All properties are even writable, thus allowing you to change contents of the message before it is written to DB. You can mark message important, parse its description or perhaps change author name!!!
-Starting from version 3.8.0, RSS Guard offers also read-only list of labels assigned to each message. You can therefore do actions in your filtering script based on which labels are assigned to the message. The property is called `assignedLabels` and is array of objects (labels). Each object/label in the array offers these properties: `title` (title of the label), `color` (color of the label) and `customId` (account-specific ID of the label).
+Each message is accessible in your script via global variable named `msg` of type [`MessageObject`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L118). Some properties are writable, thus allowing you to change contents of the message before it is written to DB. You can mark message important, parse its description or perhaps change author name!!!
 
-Passed message also offers special function `MessageObject.isDuplicateWithAttribute(DuplicationAttributeCheck)` which allows you to perform runtime check for existence of the message in RSS Guard's database. The parameter is integer value from enumeration [`DuplicationAttributeCheck`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L83) and specifies how exactly you want to determine if given message is "duplicate".
+RSS Guard 3.8.0+ offers also read-only list of labels assigned to each message. You can therefore do actions in your filtering script based on which labels are assigned to the message. The property is called `assignedLabels` and is array of `Label` objects. Each `Label` in the array offers these properties: `title` (title of the label), `color` (color of the label) and `customId` (account-specific ID of the label).
+
+Passed message also offers special function `MessageObject.isDuplicateWithAttribute(DuplicationAttributeCheck)` which allows you to perform runtime check for existence of the message in RSS Guard's database. The parameter is integer value from enumeration [`DuplicationAttributeCheck`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L91) and specifies how exactly you want to determine if given message is "duplicate".
 
 For example if you want to check if there is already another message with same author in database, then you call `msg.isDuplicateWithAttribute(4)`. Enumeration even supports "flags" approach, thus you can combine multiple checks via bitwise `OR` operation in single call, for example like this: `msg.isDuplicateWithAttribute(4 | 16)`.
 
@@ -121,10 +122,10 @@ Accept only messages from "Bob" while also marking them important.
 function filterMessage() {
   if (msg.author == "Bob") {
     msg.isImportant = true;
-    return 1; // You can also use MSG_ACCEPT (starting with 3.7.1 version).
+    return MSG_ACCEPT;
   }
   else {
-    return 2; // You can also use MSG_IGNORE (starting with 3.7.1 version).
+    return MSG_IGNORE;
   }
 }
 ```
@@ -132,11 +133,11 @@ Replace all dogs with cats!
 ```js
 function filterMessage() {
   msg.title = msg.title.replace("dogs", "cats");
-  return 1;
+  return MSG_ACCEPT;
 }
 ```
 ### "Message filters" dialog
-The dialog is accessible from menu `Messages -> Message filters` and it is the central place for message filters management within RSS Guard. It allows you to:
+The dialog is accessible from menu `Messages -> Message filters` and is the central place for message filters management within RSS Guard. It allows you to:
 * add or remove message filters,
 * assign filter to whatever feeds (across all accounts) you want,
 * rename filters and write their `JavaScript`-based scripts,

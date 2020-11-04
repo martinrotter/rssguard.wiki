@@ -136,7 +136,7 @@ function filterMessage() {
   return MSG_ACCEPT;
 }
 ```
-### "Message filters" dialog
+### `Message filters` dialog
 The dialog is accessible from menu `Messages -> Message filters` and is the central place for message filters management within RSS Guard. It allows you to:
 * add or remove message filters,
 * assign filter to whatever feeds (across all accounts) you want,
@@ -161,7 +161,7 @@ data\config\config.ini
 ```
 This is _fully-portable mode_.
 
-Otherwise, standard "config" folder is used. Check "About RSS Guard" dialog to find more info on significant paths used.
+Otherwise, standard "config" folder is used. Check `About RSS Guard` dialog to find more info on significant paths used.
 
 ## Generating debug log file
 If you run into problems with RSS Guard and you need your problems fixed, you should provide log file from the time when problem occurred. RSS Guard writes all important information to standard output, which is usually calling terminal.

@@ -1,1 +1,0 @@
-You need to compile RSS Guard if binary distribution is not available for your platform. **Follow steps found in top of file [build.pro](https://github.com/martinrotter/rssguard/blob/master/build.pro).**

@@ -9,6 +9,7 @@
     * [Message filtering](#message-filtering)
 * [Misc](#misc)
     * [Portable user data](#portable-user-data)
+    * [Generating debug log file](#generating-debug-log-file)
 
 # Foreword
 First, let me say, that you can contact RSS Guard's lead developer via [e-mail](mailto:rotter.martinos@gmail.com) or just submit a ticket here in the repository.
@@ -35,6 +36,8 @@ If you are interested in creating translations for RSS Guard, then do this:
 
 1. Go [here](http://www.transifex.com/projects/p/rssguard) and check status of currently supported localizations.
 2. [Login](http://www.transifex.com/signin) (you can use social networks to login) and work on existing translations. If no translation team for your country/language exists, then ask for creating of localization team via the website.
+
+**All translators commit themselves to keep their translations up-to-date. If some translations are not updated by their authors regularly and only small number of strings is translated, then those translations along with their teams will be eventually REMOVED from the project!!! At least 50% of strings must be translated for translation to being added to project.**
 
 # Features
 RSS Guard is simple (yet powerful) feed reader. It is able to fetch the most known feed formats, including RSS/RDF/ATOM/JSON. RSS Guard is developed on top of the [Qt library](http://qt-project.org) and it supports these operating systems:
@@ -89,6 +92,59 @@ RSS Guard is simple (yet powerful) feed reader. It is able to fetch the most kno
     * ability to tweak columns in displayed list of messages.
 
 ## Message filtering
+RSS Guard supports _automagic_ message filtering. The filtering system is automatically triggered when new messages for each feed are downloaded. User can write scripts which perform filtering decisions. [**JavaScript with ECMA standard**](http://www.ecma-international.org/publications/standards/Ecma-262.htm) is supported.
+
+### Message downloading/filtering workflow
+```
+foreach (feed in feeds_to_update) do
+  messages = download_messages(feed)
+  filtered_messages = filter_messages(messages)
+  
+  save_messages_to_database(filtered_messages)
+```
+As you can see, RSS Guard processes all feeds scheduled for message downloading one by one; downloading new messages, feeding them to filtering system and then saving all approved messages to RSS Guard's database.
+
+### Writing message filter
+
+Message filter consists of arbitrary JavaScript code which must provide function with prototype `function filterMessage() { }`. This function must be fast and must return integer values which belong to enumeration [`FilteringAction`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L75). For example, your function must return `2` to block the message which is subsequently NOT saved into database. For easier usage (starting from version 3.7.1) RSS Guard offers named variable for this, which are called `MSG_ACCEPT` and `MSG_IGNORE`.
+
+Each message is accessible in your script via global variable named `msg` which is of type [`MessageObject`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L108). All properties are even writable, thus allowing you to change contents of the message before it is written to DB. You can mark message important, parse its description or perhaps change author name!!!
+Starting from version 3.8.0, RSS Guard offers also read-only list of labels assigned to each message. You can therefore do actions in your filtering script based on which labels are assigned to the message. The property is called `assignedLabels` and is array of objects (labels). Each object/label in the array offers these properties: `title` (title of the label), `color` (color of the label) and `customId` (account-specific ID of the label).
+
+Passed message also offers special function `MessageObject.isDuplicateWithAttribute(DuplicationAttributeCheck)` which allows you to perform runtime check for existence of the message in RSS Guard's database. The parameter is integer value from enumeration [`DuplicationAttributeCheck`](https://github.com/martinrotter/rssguard/blob/master/src/librssguard/core/message.h#L83) and specifies how exactly you want to determine if given message is "duplicate".
+
+For example if you want to check if there is already another message with same author in database, then you call `msg.isDuplicateWithAttribute(4)`. Enumeration even supports "flags" approach, thus you can combine multiple checks via bitwise `OR` operation in single call, for example like this: `msg.isDuplicateWithAttribute(4 | 16)`.
+
+### Examples
+Accept only messages from "Bob" while also marking them important.
+```js
+function filterMessage() {
+  if (msg.author == "Bob") {
+    msg.isImportant = true;
+    return 1; // You can also use MSG_ACCEPT (starting with 3.7.1 version).
+  }
+  else {
+    return 2; // You can also use MSG_IGNORE (starting with 3.7.1 version).
+  }
+}
+```
+Replace all dogs with cats!
+```js
+function filterMessage() {
+  msg.title = msg.title.replace("dogs", "cats");
+  return 1;
+}
+```
+### "Message filters" dialog
+The dialog is accessible from menu `Messages -> Message filters` and it is the central place for message filters management within RSS Guard. It allows you to:
+* add or remove message filters,
+* assign filter to whatever feeds (across all accounts) you want,
+* rename filters and write their `JavaScript`-based scripts,
+* reformat source code of script with `clang-format` tool (which is preinstalled on Windows version of RSS Guard),
+* debug your script against sample `MessageObject` instance.
+
+### Performance
+Note that evaluations of JavaScript expressions are NOT that fast. They are much slower than native `C++` code, but well-optimized scripts usually take only several miliseconds to finish for each message.
 
 # Misc
 Here you can find some useful insights into RSS Guard's modus operandi.
@@ -106,4 +162,21 @@ This is _fully-portable mode_.
 
 Otherwise, standard "config" folder is used. Check "About RSS Guard" dialog to find more info on significant paths used.
 
-**All translators commit themselves to keep their translations up-to-date. If some translations are not updated by their authors regularly and only small number of strings is translated, then those translations along with their teams will be eventually REMOVED from the project!!! At least 50% of strings must be translated for translation to being added to project.**
+## Generating debug log file
+If you run into problems with RSS Guard and you need your problems fixed, you should provide log file from the time when problem occurred. RSS Guard writes all important information to standard output, which is usually calling terminal.
+
+To redirect debug output of RSS Guard to log file, do this:
+
+* Windows
+  1. You need to open command line, run `CTRL + R` and write `cmd`.
+  2. Navigate to your RSS Guard installation folder, `cd C:\Programs\rssguard\`. This is the folder which contains `rssguard.exe`.
+  3. Enter `.\rssguard.exe --log '.\log.txt'`. RSS Guard will now start. You can of course specify arbitrary file where to store log and its location must be writable. The `--log` syntax is supported starting from RSS Guard 3.8.0. Older versions do not support capturing debug output.
+  4. Now try to simulate your problem.
+  5. Attach generated `log.txt` file to your bug report.
+
+* Linux
+  1. You need to open command line, run terminal emulator.
+  2. Navigate to your RSS Guard installation folder, `cd /my/root/rssguard'. This step is not usually needed.
+  3. Enter `rssguard > /home/<user>/log.txt 2>&1`. RSS Guard will now start.
+  4. Now try to simulate your problem.
+  5. Attach generated `log.txt` file to your bug report.

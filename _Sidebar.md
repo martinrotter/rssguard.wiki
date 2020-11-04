@@ -1,3 +1,5 @@
+## [Documentation (WIP)](Documentation)
+
 ## Information
 * [Basic information](Home)
 * [Features](Features)

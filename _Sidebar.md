@@ -1,5 +1,5 @@
 
-## [Docs(WIP)](Documentation)
+## [Documentation (WIP)](Documentation)
 
 ## Downloads & builds
 * [Official downloads](Official-downloads)

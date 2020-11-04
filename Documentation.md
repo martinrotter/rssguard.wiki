@@ -1,32 +1,27 @@
 # **WIP**
 
+# ToC
+* [Foreword](#foreword)
+    * [Philosophy](#philosophy)
+    * [Versioning](#versioning)
+    * [Reporting bugs](#reporting-bugs)
 
-Contacts
---------
-* [author's e-mail](mailto:rotter.martinos@gmail.com).
+# Foreword
+First, let me say, that you can contact RSS Guard's lead developer via [e-mail](mailto:rotter.martinos@gmail.com) or just submit a ticket here in the repository.
 
-Donate
-------
-See **Sponsor** button on the top of this page. **I say "thank you" for all your support, donators.**
+I am glad to accept any kind of donations, see ♥ **Sponsor** button on the top of this page. **I say "thank you" for all your support, my donators.** Also, I personally send "thank you" to all contributors (translators, source code contributors, issue reporters) and users.
 
-Thanks to
------
-I personally send "thank you" to all contributors (translators, source code contributors, issue reporters) and users.
-
-Philosophy
-----------
+## Philosophy
 RSS Guard tends to be independent software. It's free, it's open-source. RSS Guard accepts donations but only as a way of saying "thank you for RSS Guard".
 
-Versioning
-----------
-RSS Guard uses semantic versioning. The versioning scheme is `X.Y.Z`, where:
+## Versioning
+RSS Guard uses [semantic versioning](https://semver.org/). The versioning scheme is `X.Y.Z`, where:
 
 * `X` marks major release version. This number will change very rarely and indicates critical new changes breaking backward compatibility.
 * `Y` indicates that there is new major feature available.
 * `Z` indicates that there are newly fixed bugs or small features introduced.
 
-Issue reporting
----------------
+## Reporting bugs
 Please, report all issues/bugs/ideas to [Issues](https://github.com/martinrotter/rssguard/issues) section. Describe your problem as precisely as possible.
 
 Portable setup

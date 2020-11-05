@@ -1,5 +1,5 @@
 
-## [Documentation](Documentation)
+## [Documentation](https://github.com/martinrotter/rssguard/blob/master/resources/docs/Documentation.md)
 
 ## Downloads & builds
 * [Official downloads](Official-downloads)

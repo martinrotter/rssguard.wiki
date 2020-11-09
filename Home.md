@@ -1,1 +1,1 @@
-Welcome to RSS Guard wiki! Please, make yourself comfortable here. Check right sidebar to see either the [full documentation](Documentation) or downloads.
+Welcome to RSS Guard wiki! Please, make yourself comfortable here. Check right sidebar to see the [**full documentation**](Documentation).

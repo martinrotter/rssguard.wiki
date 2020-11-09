@@ -1,1 +1,1 @@
-Welcome to RSS Guard wiki! Please, make yourself comfortable here. Check right sidebar to see the [**full documentation**](Documentation).
+Welcome to RSS Guard wiki! Please, make yourself comfortable here. Check right sidebar to see the [**full documentation**](https://github.com/martinrotter/rssguard/blob/master/resources/docs/Documentation.md#documentation).

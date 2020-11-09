@@ -1,1 +1,1 @@
-## [Documentation](https://github.com/martinrotter/rssguard/blob/master/resources/docs/Documentation.md)
+## [Documentation](https://github.com/martinrotter/rssguard/blob/master/resources/docs/Documentation.md#documentation)
